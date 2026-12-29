@@ -1,0 +1,28 @@
+# System Replacements
+
+Installs and updates the System Replacements apps. Part of [System Replacements](https://github.com/systemreplacements/SystemReplacements).
+
+## Build
+
+```bash
+./gradlew assembleRelease    # JDK 17, Android SDK 35
+```
+
+The APK is in `app/build/outputs/apk/release/`. `common/` is the settings screen, theme and
+updater shared by all System Replacements apps.
+
+Updates are published on the `updates` branch; the app checks it and updates itself.
+
+## Apps
+
+- [Calculator](https://github.com/systemreplacements/Calculator): A simple calculator with history.
+- [Compass](https://github.com/systemreplacements/Compass): A simple compass.
+- [Notes](https://github.com/systemreplacements/Notes): Simple notes.
+- [Recorder](https://github.com/systemreplacements/Recorder): A simple voice recorder.
+- [Security](https://github.com/systemreplacements/Security): Permission check, app controls and backup system settings (Shizuku).
+- [Cleaner](https://github.com/systemreplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
+- [Viewer](https://github.com/systemreplacements/Viewer): Photos, videos and documents. Based on Omnitext.
+
+## License
+
+GPL-3.0, see LICENSE.

@@ -1,0 +1,13 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+
+# Release output and keys never go in the repo
+/release/
+*.jks
+*.keystore
+/.repos/
