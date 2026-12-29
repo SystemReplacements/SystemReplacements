@@ -94,6 +94,7 @@ private val APPS = listOf(
     Known("org.sysreplace.viewer", "Viewer", "Photos, videos and documents"),
     Known("org.sysreplace.files", "Files", "File manager"),
     Known("org.sysreplace.camera", "Camera", "Photos and videos"),
+    Known("org.sysreplace.keyboard", "Keyboard", "Typing, suggestions, emoji, clipboard"),
     Known("org.sysreplace.manager", "System Replacements", "This app"),
 )
 

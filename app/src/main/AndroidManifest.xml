@@ -10,6 +10,7 @@
         <package android:name="org.sysreplace.appmanager" />
         <package android:name="org.sysreplace.files" />
         <package android:name="org.sysreplace.camera" />
+        <package android:name="org.sysreplace.keyboard" />
         <package android:name="org.sysreplace.cleaner" />
         <package android:name="org.sysreplace.viewer" />
     </queries>
