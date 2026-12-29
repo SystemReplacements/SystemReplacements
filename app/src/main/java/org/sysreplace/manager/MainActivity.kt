@@ -95,6 +95,7 @@ private val APPS = listOf(
     Known("org.sysreplace.camera", "Camera", "Photos and videos"),
     Known("org.sysreplace.keyboard", "Keyboard", "Typing, suggestions, emoji, clipboard"),
     Known("org.sysreplace.passwords", "Passwords", "Password manager with autofill and sync"),
+    Known("org.sysreplace.phone", "Phone", "Calls, contacts and messages"),
     Known("org.sysreplace.manager", "System Replacements", "This app"),
 )
 

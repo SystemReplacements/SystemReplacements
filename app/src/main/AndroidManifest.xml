@@ -16,6 +16,7 @@
         <package android:name="org.sysreplace.camera" />
         <package android:name="org.sysreplace.keyboard" />
         <package android:name="org.sysreplace.passwords" />
+        <package android:name="org.sysreplace.phone" />
         <package android:name="org.sysreplace.cleaner" />
         <package android:name="org.sysreplace.viewer" />
     </queries>
