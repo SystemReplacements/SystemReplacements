@@ -19,7 +19,9 @@ Updates are published on the `updates` branch; the app checks it and updates its
 - [Compass](https://github.com/SystemReplacements/Compass): A simple compass.
 - [Notes](https://github.com/SystemReplacements/Notes): Simple notes.
 - [Recorder](https://github.com/SystemReplacements/Recorder): A simple voice recorder.
-- [Security](https://github.com/SystemReplacements/Security): Permission check, app controls and backup system settings (Shizuku).
+- [AppManager](https://github.com/SystemReplacements/AppManager): Apps: uninstall, disable, permissions and more with Shizuku; privacy check; backup system settings.
+- [Files](https://github.com/SystemReplacements/Files): A simple file manager.
+- [Camera](https://github.com/SystemReplacements/Camera): A simple camera for photos and videos.
 - [Cleaner](https://github.com/SystemReplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
 - [Viewer](https://github.com/SystemReplacements/Viewer): Photos, videos and documents. Based on Omnitext.
 

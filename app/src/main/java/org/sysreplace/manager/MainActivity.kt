@@ -71,21 +71,15 @@ import org.sysreplace.common.Updates
 import org.sysreplace.common.Updates.Status
 
 class MainActivity : SRActivity() {
+    override val selfUpdatePrompt = false  // its own row in the list has the Update button
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent { SRAppTheme { App() } }
     }
 }
 
-private val CHANGELOG = listOf(
-    Release("0.2.0", "Dec 2026", listOf(
-        "Standard Android look with wallpaper colors (Material You)",
-        "Theme and language settings, changelog, update check",
-        "New bundled apps: SR Cleaner and SR Viewer",
-        "Security: one list, permission controls and backup system settings")),
-    Release("0.1.0", "Dec 2026", listOf(
-        "First version: system app list with descriptions, FOSS replacements, restore, Shizuku, auto-updates")),
-)
+/** Empty until the first public release; entries start from then on. */
+private val CHANGELOG = emptyList<Release>()
 
 /** Our apps, in list order, so the list shows even before GitHub answers. */
 private data class Known(val pkg: String, val name: String, val what: String)
@@ -95,9 +89,11 @@ private val APPS = listOf(
     Known("org.sysreplace.compass", "Compass", "Compass"),
     Known("org.sysreplace.notes", "Notes", "Simple notes"),
     Known("org.sysreplace.recorder", "Recorder", "Voice recorder"),
-    Known("org.sysreplace.security", "Security", "Permission check and backup system settings"),
+    Known("org.sysreplace.appmanager", "App manager", "Uninstall, disable, permissions, privacy check"),
     Known("org.sysreplace.cleaner", "Cleaner", "Cache, leftovers and junk files"),
     Known("org.sysreplace.viewer", "Viewer", "Photos, videos and documents"),
+    Known("org.sysreplace.files", "Files", "File manager"),
+    Known("org.sysreplace.camera", "Camera", "Photos and videos"),
     Known("org.sysreplace.manager", "System Replacements", "This app"),
 )
 
