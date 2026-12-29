@@ -11,7 +11,7 @@ Installs and updates the System Replacements apps. Part of [System Replacements]
 The APK is in `app/build/outputs/apk/`. `common/` is the settings screen, theme and
 updater shared by all System Replacements apps.
 
-Updates are published on the `updates` branch; the app checks it and updates itself.
+Builds are published on the `updates` branch; the [System Replacements](https://github.com/SystemReplacements/SystemReplacements) app installs and updates them.
 
 ## Apps
 

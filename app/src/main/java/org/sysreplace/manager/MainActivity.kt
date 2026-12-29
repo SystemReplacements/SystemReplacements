@@ -71,7 +71,6 @@ import org.sysreplace.common.Updates
 import org.sysreplace.common.Updates.Status
 
 class MainActivity : SRActivity() {
-    override val selfUpdatePrompt = false  // its own row in the list has the Update button
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent { SRAppTheme { App() } }
