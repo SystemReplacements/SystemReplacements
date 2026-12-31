@@ -23,7 +23,6 @@ Builds are published on the `updates` branch; the [System Replacements](https://
 - [Files](https://github.com/SystemReplacements/Files): A simple file manager.
 - [Camera](https://github.com/SystemReplacements/Camera): A simple camera for photos and videos.
 - [Keyboard](https://github.com/SystemReplacements/Keyboard): A keyboard with word suggestions, Polish letters, emoji and clipboard history.
-- [Manager](https://github.com/SystemReplacements/Manager): Password manager: Android app with autofill, Firefox extension and a sync server for your own computer.
 - [Phone](https://github.com/SystemReplacements/Phone): Calls, contacts and messages in one app: dialer, call screen, contacts and SMS.
 - [Cleaner](https://github.com/SystemReplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
 - [Viewer](https://github.com/SystemReplacements/Viewer): Opens photos, videos, music, PDFs and text.

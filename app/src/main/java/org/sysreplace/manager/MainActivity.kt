@@ -61,6 +61,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.sysreplace.common.PrefSwitch
+import org.sysreplace.common.CHECK_UPDATES
+import org.sysreplace.common.ActionSetting
 import org.sysreplace.common.Release
 import org.sysreplace.common.SRActivity
 import org.sysreplace.common.SRAppTheme
@@ -76,6 +78,11 @@ class MainActivity : SRActivity() {
         // On a fresh start nothing of ours is installing, so any open session is a leftover.
         if (!cleaned) { cleaned = true; val c = applicationContext; Thread { Updates.abandonSessions(c) }.start() }
         setContent { SRAppTheme { App() } }
+    }
+    // "Check for updates" in another app's settings brings this one to the front: look again.
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        if (intent.getBooleanExtra(CHECK_UPDATES, false)) checkRequests++
     }
     companion object { @Volatile private var cleaned = false }
 }
@@ -97,7 +104,6 @@ private val APPS = listOf(
     Known("org.sysreplace.files", "Files", "File manager"),
     Known("org.sysreplace.camera", "Camera", "Photos and videos"),
     Known("org.sysreplace.keyboard", "Keyboard", "Typing, suggestions, emoji, clipboard"),
-    Known("org.sysreplace.passwords", "Passwords", "Password manager with autofill and sync"),
     Known("org.sysreplace.phone", "Phone", "Calls, contacts and messages"),
     Known("org.sysreplace.manager", "System Replacements", "This app"),
 )
@@ -108,12 +114,16 @@ private fun App() {
     if (settings) {
         SettingsScreen("System Replacements", CHANGELOG, onBack = { settings = false }) {
             SettingsSection("Updates") {
+                ActionSetting("Check for updates", "Looks on GitHub for new versions of all apps") { settings = false; checkRequests++ }
                 PrefSwitch("mgr_update_on_open", false, "Update everything when opened",
                     "Starts installing all updates as soon as the list loads")
             }
         }
     } else Home { settings = true }
 }
+
+/** Bumped to make the list look for updates again. */
+private var checkRequests by mutableIntStateOf(0)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -172,7 +182,7 @@ private fun Home(openSettings: () -> Unit) {
             loading = false; tick++
         }
     }
-    LaunchedEffect(Unit) { load() }
+    LaunchedEffect(checkRequests) { load() }
     // Once per opening: statuses change on every return to the app, and an update the user
     // cancelled at Android's confirmation must not start again each time.
     var autoUpdated by remember { mutableStateOf(false) }
@@ -186,7 +196,7 @@ private fun Home(openSettings: () -> Unit) {
 
     Scaffold(topBar = {
         TopAppBar(title = { Text("System Replacements") }, actions = {
-            IconButton(onClick = ::load, enabled = !loading) { Icon(Icons.Default.Refresh, "Check again") }
+            IconButton(onClick = ::load, enabled = !loading) { Icon(Icons.Default.Refresh, "Check for updates") }
             IconButton(onClick = openSettings) { Icon(Icons.Outlined.Settings, "Settings") }
         })
     }) { pad ->
