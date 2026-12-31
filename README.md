@@ -1,7 +1,7 @@
 # System Replacements
 
 Simple, open source replacements for the system apps on Xiaomi phones (made on a Redmi Note 13 4G),
-useful on any Android 8+ phone. No ads, no tracking, no account. None of them go online except Store, which downloads apps.
+useful on any Android 8+ phone. No ads, no tracking, no account. None of them go online except Store, which downloads apps, and Maps, which loads the map from OpenStreetMap.
 
 ## Install
 
@@ -59,6 +59,7 @@ They should work on any phone or tablet with Android 8 or newer, but problems on
 - [Cleaner](https://github.com/SystemReplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
 - [Viewer](https://github.com/SystemReplacements/Viewer): Opens photos, videos, music, PDFs and text.
 - [Store](https://github.com/SystemReplacements/Store): App store for F-Droid repositories (F-Droid, IzzyOnDroid, microG, Guardian Project and this one), laid out like F-Droid.
+- [Map](https://github.com/SystemReplacements/Map): Maps from OpenStreetMap (search, directions) and seeing where the people you choose are, over encrypted texts, with their consent.
 
 ## License
 
