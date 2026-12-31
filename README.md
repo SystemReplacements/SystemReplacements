@@ -1,7 +1,7 @@
 # System Replacements
 
 Simple, open source replacements for the system apps on Xiaomi phones (made on a Redmi Note 13 4G),
-useful on any Android 8+ phone. No ads, no tracking, no account, no internet access.
+useful on any Android 8+ phone. No ads, no tracking, no account. None of them go online except Store, which downloads apps.
 
 ## Install
 
@@ -24,6 +24,9 @@ The apps come from our own F-Droid repository, so they install and update like a
 
 3. **Install.** Refresh the list, then install the apps you want. Updates show up there too.
 
+Once it's installed, our own app store, **Store**, can take over: it comes with this repository, F-Droid,
+IzzyOnDroid, microG and Guardian Project already added.
+
 Apps you installed earlier with the old System Replacements app update in place: no need to uninstall
 them. That old app itself is no longer needed and can be uninstalled.
 
@@ -43,6 +46,7 @@ Each app's source code is in its own repository (list below).
 - [Launcher](https://github.com/SystemReplacements/Launcher): Home screen: pages of apps, dock, app drawer (or none: every app on the home screen), folders, widgets and search.
 - [Cleaner](https://github.com/SystemReplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
 - [Viewer](https://github.com/SystemReplacements/Viewer): Opens photos, videos, music, PDFs and text.
+- [Store](https://github.com/SystemReplacements/Store): App store for F-Droid repositories (F-Droid, IzzyOnDroid, microG, Guardian Project and this one), laid out like F-Droid.
 
 ## License
 
