@@ -73,8 +73,11 @@ import org.sysreplace.common.Updates.Status
 class MainActivity : SRActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // On a fresh start nothing of ours is installing, so any open session is a leftover.
+        if (!cleaned) { cleaned = true; val c = applicationContext; Thread { Updates.abandonSessions(c) }.start() }
         setContent { SRAppTheme { App() } }
     }
+    companion object { @Volatile private var cleaned = false }
 }
 
 /** Empty until the first public release; entries start from then on. */
@@ -170,8 +173,13 @@ private fun Home(openSettings: () -> Unit) {
         }
     }
     LaunchedEffect(Unit) { load() }
+    // Once per opening: statuses change on every return to the app, and an update the user
+    // cancelled at Android's confirmation must not start again each time.
+    var autoUpdated by remember { mutableStateOf(false) }
     LaunchedEffect(index, statuses) {
-        if (index != null && statuses.isNotEmpty() && SRSettings.bool("mgr_update_on_open", false)) updateAll()
+        if (!autoUpdated && index != null && statuses.isNotEmpty() && SRSettings.bool("mgr_update_on_open", false)) {
+            autoUpdated = true; updateAll()
+        }
     }
 
     val updates = statuses.count { it.value == Status.Update && index?.any { r -> r.pkg == it.key } == true }
