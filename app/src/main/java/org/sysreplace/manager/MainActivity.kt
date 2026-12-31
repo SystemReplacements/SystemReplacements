@@ -61,7 +61,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.sysreplace.common.PrefSwitch
-import org.sysreplace.common.CHECK_UPDATES
 import org.sysreplace.common.ActionSetting
 import org.sysreplace.common.Release
 import org.sysreplace.common.SRActivity
@@ -78,11 +77,6 @@ class MainActivity : SRActivity() {
         // On a fresh start nothing of ours is installing, so any open session is a leftover.
         if (!cleaned) { cleaned = true; val c = applicationContext; Thread { Updates.abandonSessions(c) }.start() }
         setContent { SRAppTheme { App() } }
-    }
-    // "Check for updates" in another app's settings brings this one to the front: look again.
-    override fun onNewIntent(intent: Intent) {
-        super.onNewIntent(intent)
-        if (intent.getBooleanExtra(CHECK_UPDATES, false)) checkRequests++
     }
     companion object { @Volatile private var cleaned = false }
 }
@@ -105,6 +99,7 @@ private val APPS = listOf(
     Known("org.sysreplace.camera", "Camera", "Photos and videos"),
     Known("org.sysreplace.keyboard", "Keyboard", "Typing, suggestions, emoji, clipboard"),
     Known("org.sysreplace.phone", "Phone", "Calls, contacts and messages"),
+    Known("org.sysreplace.launcher", "Launcher", "Home screen with app drawer, folders and widgets"),
     Known("org.sysreplace.manager", "System Replacements", "This app"),
 )
 

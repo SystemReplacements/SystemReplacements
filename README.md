@@ -24,6 +24,7 @@ Builds are published on the `updates` branch; the [System Replacements](https://
 - [Camera](https://github.com/SystemReplacements/Camera): A simple camera for photos and videos.
 - [Keyboard](https://github.com/SystemReplacements/Keyboard): A keyboard with word suggestions, Polish letters, emoji and clipboard history.
 - [Phone](https://github.com/SystemReplacements/Phone): Calls, contacts and messages in one app: dialer, call screen, contacts and SMS.
+- [Launcher](https://github.com/SystemReplacements/Launcher): Home screen: pages of apps, dock, app drawer (or none: every app on the home screen), folders, widgets and search.
 - [Cleaner](https://github.com/SystemReplacements/Cleaner): Clears cache, leftovers, trash, temporary files, APKs, duplicates and large files.
 - [Viewer](https://github.com/SystemReplacements/Viewer): Opens photos, videos, music, PDFs and text.
 
