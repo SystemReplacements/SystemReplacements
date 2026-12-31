@@ -60,6 +60,7 @@ They should work on any phone or tablet with Android 8 or newer, but problems on
 - [Viewer](https://github.com/SystemReplacements/Viewer): Opens photos, videos, music, PDFs and text.
 - [Store](https://github.com/SystemReplacements/Store): App store for F-Droid repositories (F-Droid, IzzyOnDroid, microG, Guardian Project and this one), laid out like F-Droid.
 - [Map](https://github.com/SystemReplacements/Map): Maps from OpenStreetMap (search, directions) and seeing where the people you choose are, over encrypted texts, with their consent.
+- [Clock](https://github.com/SystemReplacements/Clock): Alarms, a world clock, a timer and a stopwatch.
 
 ## License
 
