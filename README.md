@@ -1,17 +1,33 @@
 # System Replacements
 
-Installs and updates the System Replacements apps. Part of [System Replacements](https://github.com/SystemReplacements/SystemReplacements).
+Simple, open source replacements for the system apps on Xiaomi phones (made on a Redmi Note 13 4G),
+useful on any Android 8+ phone. No ads, no tracking, no account, no internet access.
 
-## Build
+## Install
 
-```bash
-./gradlew assembleRelease          # JDK 17, Android SDK 35
-```
+The apps come from our own F-Droid repository, so they install and update like any F-Droid app.
 
-The APK is in `app/build/outputs/apk/`. `common/` is the settings screen, theme and
-texts shared by all System Replacements apps.
+1. **Get an app store for F-Droid repositories.** [Droid-ify](https://github.com/Droid-ify/client/releases)
+   is recommended (it can update apps in the background); [F-Droid](https://f-droid.org) works too.
+   When Android asks, allow it to install apps.
+2. **Add the repository.** Copy this address and add it in the app:
+   Droid-ify: Settings → Repositories → **+**. F-Droid: Settings → Repositories → **+**.
 
-Builds are published on the `updates` branch; the [System Replacements](https://github.com/SystemReplacements/SystemReplacements) app installs and updates them.
+   ```
+   https://raw.githubusercontent.com/SystemReplacements/SystemReplacements/fdroid/repo?fingerprint=9B33DF9B6F7C7E2A0180B2B9B7A68FFDC9E9A68BA366ADB3BBCB088EE787CA8D
+   ```
+
+   If the app asks for the address and the fingerprint separately:
+
+   - Address: `https://raw.githubusercontent.com/SystemReplacements/SystemReplacements/fdroid/repo`
+   - Fingerprint: `9B33DF9B6F7C7E2A0180B2B9B7A68FFDC9E9A68BA366ADB3BBCB088EE787CA8D`
+
+3. **Install.** Refresh the list, then install the apps you want. Updates show up there too.
+
+Apps you installed earlier with the old System Replacements app update in place: no need to uninstall
+them. That old app itself is no longer needed and can be uninstalled.
+
+Each app's source code is in its own repository (list below).
 
 ## Apps
 

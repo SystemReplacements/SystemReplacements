@@ -1,23 +1,17 @@
 # Privacy policy: System Replacements
 
-Last updated: 29 December 2026
+Last updated: 31 December 2026
 
-System Replacements has no accounts, no ads, no analytics and no tracking. It does not collect, sell or share
-any personal data. The developer receives no data from the app.
+The System Replacements apps have no accounts, no ads, no analytics and no tracking. They don't collect,
+sell or share any personal data, and none of them can use the internet. The developer receives no data.
+Each app has its own privacy policy in its repository.
 
-## What the app uses
+## The F-Droid repository
 
-- It shows which System Replacements apps are installed.
-- Your settings (theme, language and the app's own options) are stored only on your phone.
-
-## Internet
-
-It downloads the list of published apps and their APK files from GitHub (raw.githubusercontent.com) when you open it or tap Install/Update. GitHub sees your IP address and which files were downloaded, as with any website; see [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-
-## Permissions
-
-Settings > Permissions in the app lists every permission it asks for and why. You can turn any of
-them off in Android's settings.
+The apps are published in an F-Droid repository on GitHub (raw.githubusercontent.com). Your F-Droid app
+(F-Droid, Droid-ify, Neo Store…) downloads the list of apps and the APK files from there. GitHub sees your
+IP address and which files were downloaded, as with any website; see
+[GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Contact
 

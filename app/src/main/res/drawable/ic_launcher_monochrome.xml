@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- White symbol for the adaptive icon; the background is the app color (values/sr_color.xml). -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <group android:scaleX="0.72" android:scaleY="0.72" android:pivotX="54" android:pivotY="54">
-        <path android:fillColor="#FFFFFF" android:pathData="M38,30 L24,44 L38,58 L38,48 L62,48 L62,40 L38,40 Z" />
-        <path android:fillColor="#CCFFFFFF" android:pathData="M70,50 L84,64 L70,78 L70,68 L46,68 L46,60 L70,60 Z" />
-    </group>
-</vector>
