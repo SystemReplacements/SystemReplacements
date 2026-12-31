@@ -50,7 +50,7 @@ They should work on any phone or tablet with Android 8 or newer, but problems on
 - [Compass](https://github.com/SystemReplacements/Compass): A simple compass.
 - [Notes](https://github.com/SystemReplacements/Notes): Simple notes.
 - [Recorder](https://github.com/SystemReplacements/Recorder): A simple voice recorder.
-- [AppManager](https://github.com/SystemReplacements/AppManager): Apps: uninstall, disable, permissions and more with Shizuku; privacy check; backup system settings.
+- [Settings](https://github.com/SystemReplacements/Settings): Settings for your phone, with Shizuku for what Android keeps for itself, and every app: uninstall, disable, permissions, privacy check.
 - [Files](https://github.com/SystemReplacements/Files): A simple file manager.
 - [Camera](https://github.com/SystemReplacements/Camera): A simple camera for photos and videos.
 - [Keyboard](https://github.com/SystemReplacements/Keyboard): A keyboard with word suggestions, Polish letters, emoji and clipboard history.
