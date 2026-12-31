@@ -32,6 +32,18 @@ them. That old app itself is no longer needed and can be uninstalled.
 
 Each app's source code is in its own repository (list below).
 
+## Main devices
+
+The apps are made for, and tested on, these three devices first:
+
+| Device | Screen | Android |
+|---|---|---|
+| Xiaomi Redmi Note 13 4G | 6.67" phone, 1080 × 2400 | Android 14 (HyperOS) |
+| Realme 8 | 6.4" phone, 1080 × 2400 | Android 13 (Realme UI 4) |
+| Lenovo Tab P11 (2nd gen), TB350FU | 11.5" tablet, 2000 × 1200 | Android 14 |
+
+They should work on any phone or tablet with Android 8 or newer, but problems on these three are fixed first.
+
 ## Apps
 
 - [Calculator](https://github.com/SystemReplacements/Calculator): A simple calculator with history.
