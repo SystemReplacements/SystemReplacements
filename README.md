@@ -61,6 +61,7 @@ They should work on any phone or tablet with Android 8 or newer, but problems on
 - [Store](https://github.com/SystemReplacements/Store): App store for F-Droid repositories (F-Droid, IzzyOnDroid, microG, Guardian Project and this one), laid out like F-Droid.
 - [Map](https://github.com/SystemReplacements/Map): Maps from OpenStreetMap (search, directions) and seeing where the people you choose are, over encrypted texts, with their consent.
 - [Clock](https://github.com/SystemReplacements/Clock): Alarms, a world clock, a timer and a stopwatch.
+- [Draw](https://github.com/SystemReplacements/Draw): Paint: drawing with layers, brushes, fill, stabilizer and undo, with the tools along the bottom and size and opacity sliders on the side.
 
 ## License
 
