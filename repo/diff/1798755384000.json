@@ -1,0 +1,1708 @@
+{
+  "repo": {
+    "timestamp": 1798845634000,
+    "categories": {
+      "Graphics": {
+        "name": {
+          "en-US": "Graphics"
+        }
+      }
+    }
+  },
+  "packages": {
+    "org.sysreplace.calculator": {
+      "metadata": {
+        "added": 1798757295000,
+        "lastUpdated": 1798843201000
+      },
+      "versions": {
+        "4778c9f3db8721852311194fdd3ac22fbf18579981bd69c09f3552570b1a41ce": null,
+        "1c3f848ab4a9c462093f37e6ec0b622a98333dc61a4d813573f648c905ce86f0": null,
+        "e39982a151a9e4023a59b03973e5d792fedb27bf9b1bb5dc1b6f20aa029bcdcc": {
+          "added": 1798843201000,
+          "file": {
+            "name": "/org.sysreplace.calculator_8.apk",
+            "sha256": "e39982a151a9e4023a59b03973e5d792fedb27bf9b1bb5dc1b6f20aa029bcdcc",
+            "size": 868925
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "8eb9b6c196b730d547856a987eb7ae5686edb0ab4bdf01849e36641a48bbc41e": {
+          "added": 1798757295000,
+          "file": {
+            "name": "/org.sysreplace.calculator_7.apk",
+            "sha256": "8eb9b6c196b730d547856a987eb7ae5686edb0ab4bdf01849e36641a48bbc41e",
+            "size": 868723
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.camera": {
+      "metadata": {
+        "added": 1798757295000,
+        "lastUpdated": 1798843201000
+      },
+      "versions": {
+        "78f9594edd226fa80390af5699ba495cad1a2cb06b0b16e7c63679dc77b49352": null,
+        "0857cecd9c5d8f2366f2bb376f7d132cc454dadd34363bd6a1bfc82ca3f6327e": null,
+        "bd1f3f7070ea57c5c3e556fcdfe1f5565b763e0cc6bf3ee366c1b725b241d9f3": {
+          "added": 1798843201000,
+          "file": {
+            "name": "/org.sysreplace.camera_7.apk",
+            "sha256": "bd1f3f7070ea57c5c3e556fcdfe1f5565b763e0cc6bf3ee366c1b725b241d9f3",
+            "size": 1797213
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 7,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        },
+        "7f1f1913aa33b17fa0a879d0a1719429134bad756b4759b5d6e159062a0a0c28": {
+          "added": 1798757295000,
+          "file": {
+            "name": "/org.sysreplace.camera_6.apk",
+            "sha256": "7f1f1913aa33b17fa0a879d0a1719429134bad756b4759b5d6e159062a0a0c28",
+            "size": 1797011
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 6,
+            "features": [
+              {
+                "name": "android.hardware.camera.any"
+              }
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.cleaner": {
+      "metadata": {
+        "added": 1798757296000,
+        "lastUpdated": 1798843201000
+      },
+      "versions": {
+        "f80c6d39682743e01242df61e395d0574e5abf94a662fdb44e0565c50e7d27d2": null,
+        "58c385c13c9df3cd944d43e0b0fd7b25555baf5d825aa128c859012bf74a8217": null,
+        "442e753951f32fd8c8c512c4ef2e2e1eaaccb99a1568e7c03a1d5e0ace3714a1": {
+          "added": 1798843201000,
+          "file": {
+            "name": "/org.sysreplace.cleaner_8.apk",
+            "sha256": "442e753951f32fd8c8c512c4ef2e2e1eaaccb99a1568e7c03a1d5e0ace3714a1",
+            "size": 982909
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        },
+        "fa21f4d85071591db497289a17d48f8562a44c7cd47caebefeb3a374e193a553": {
+          "added": 1798757296000,
+          "file": {
+            "name": "/org.sysreplace.cleaner_7.apk",
+            "sha256": "fa21f4d85071591db497289a17d48f8562a44c7cd47caebefeb3a374e193a553",
+            "size": 965667
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.clock": {
+      "metadata": {
+        "added": 1798843201000,
+        "lastUpdated": 1798845632000
+      },
+      "versions": {
+        "69849e97bd8313d2232ee9eeb45a0d338fed0af5070d886161576dfb211880ea": null,
+        "d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.clock_4.apk",
+            "sha256": "d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21",
+            "size": 1115505
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "09c82555fa168b1cd037020849c129f8dfa543e2c69486b7599b8ec6cfcca252": {
+          "added": 1798843201000,
+          "file": {
+            "name": "/org.sysreplace.clock_3.apk",
+            "sha256": "09c82555fa168b1cd037020849c129f8dfa543e2c69486b7599b8ec6cfcca252",
+            "size": 1098719
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.compass": {
+      "metadata": {
+        "added": 1798757296000,
+        "lastUpdated": 1798843202000
+      },
+      "versions": {
+        "8647db7c69d2795d19b8553d6f3feff106a06ae395a1faadeefaa7ac87fb2bd3": null,
+        "5338c960aeaa67c15e2b10a2b5f08174e1750d23c1444897b0a4111b39f1d948": null,
+        "92e85baa2e082cc217545c18c38a5b85f052a88fe2092b09bdd89e984f0bda94": {
+          "added": 1798843202000,
+          "file": {
+            "name": "/org.sysreplace.compass_7.apk",
+            "sha256": "92e85baa2e082cc217545c18c38a5b85f052a88fe2092b09bdd89e984f0bda94",
+            "size": 851495
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "cfbf7683cd12093281e6d8d6c7440b54a1fbb006f768a4a71da8cc34f8c55584": {
+          "added": 1798757296000,
+          "file": {
+            "name": "/org.sysreplace.compass_6.apk",
+            "sha256": "cfbf7683cd12093281e6d8d6c7440b54a1fbb006f768a4a71da8cc34f8c55584",
+            "size": 851293
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.2",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.files": {
+      "metadata": {
+        "added": 1798757296000,
+        "lastUpdated": 1798843202000
+      },
+      "versions": {
+        "4ad7ede003285d2b01b68cc82f1e8e51e5e8a64e556ec10f69a0403270c13525": null,
+        "1616fd8d623b8352e3ae8c810d9220b4b76d18c944c53edff0df3e1c2691f1e4": null,
+        "b9a5b737ad3f33eea393f17cf89df17144508fa62e807240cf281b446718d8cc": {
+          "added": 1798843202000,
+          "file": {
+            "name": "/org.sysreplace.files_8.apk",
+            "sha256": "b9a5b737ad3f33eea393f17cf89df17144508fa62e807240cf281b446718d8cc",
+            "size": 1114257
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.6",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "d6f919e4246fc3a7d59fc7c7ad1fe56248200c009fffffa5f0a3ffd0d63b6b21": {
+          "added": 1798757296000,
+          "file": {
+            "name": "/org.sysreplace.files_7.apk",
+            "sha256": "d6f919e4246fc3a7d59fc7c7ad1fe56248200c009fffffa5f0a3ffd0d63b6b21",
+            "size": 1114051
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 29
+              },
+              {
+                "name": "org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.keyboard": {
+      "metadata": {
+        "added": 1798807846000,
+        "lastUpdated": 1798843202000,
+        "description": {
+          "en-US": "<p>A light keyboard that learns your words on your phone, and only there.</p>\n<ul>\n<li>Word suggestions in English and Polish (over 400,000 built-in words), plus the words you use, learned only on your phone</li>\n<li>Hold a key for Polish letters and accents (ą ć ę ł ń ó ś ź ż), numbers and symbols</li>\n<li>Slide on the space bar to move the cursor; slide left from Delete to delete whole words</li>\n<li>Emoji, grouped, with your recent ones first</li>\n<li>Clipboard history: tap to paste, pin what you want to keep</li>\n<li>Editing bar: select all, copy, paste, undo, cursor keys</li>\n<li>Themes: like the app (light or dark), Blue, Light blue or Space</li>\n<li>Number row, key hints, key height, sound and vibration options</li>\n<li>Number pad in number fields; \"@\" and \"/\" in email and web address fields</li>\n<li>Nothing is learned in password fields and incognito tabs</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n<p>Suggestion word lists made from <a href=\"https://github.com/hermitdave/FrequencyWords\">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0).</p>\n"
+        }
+      },
+      "versions": {
+        "dc26922cb4db9160bb3353470359aa593d9e4ea926b95ec5ef441b7b8219a5ee": null,
+        "11b5e97d458929a54b589b94b7b9a68d4332c7f021da4b988b3660c3977e7d68": null,
+        "e1f3ee71c1da2a256b843176e06d6e0a61d95c336a9e1e1d830909fdf28f060d": {
+          "added": 1798843202000,
+          "file": {
+            "name": "/org.sysreplace.keyboard_8.apk",
+            "sha256": "e1f3ee71c1da2a256b843176e06d6e0a61d95c336a9e1e1d830909fdf28f060d",
+            "size": 3739293
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.6",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "6afbfd300bcc45c8a068aad57068b14c9fca687aa995365c23f1da0a58f02133": {
+          "added": 1798807846000,
+          "file": {
+            "name": "/org.sysreplace.keyboard_7.apk",
+            "sha256": "6afbfd300bcc45c8a068aad57068b14c9fca687aa995365c23f1da0a58f02133",
+            "size": 3738807
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.launcher": {
+      "metadata": {
+        "added": 1798757297000,
+        "lastUpdated": 1798843202000
+      },
+      "versions": {
+        "061ceda60bacfec5ae8fe10a61229a459ac84ebbd7a726603139dd030616d890": null,
+        "456f41b771f036e1650b0aaf0ac7176f20e93131cded96acdce68510be846078": null,
+        "af3383101c114b7883a69928354e2e8e69a101a407f0352d011154d49bc3a53d": {
+          "added": 1798843202000,
+          "file": {
+            "name": "/org.sysreplace.launcher_11.apk",
+            "sha256": "af3383101c114b7883a69928354e2e8e69a101a407f0352d011154d49bc3a53d",
+            "size": 1151035
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.8",
+            "versionCode": 11,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.EXPAND_STATUS_BAR"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER_HINTS"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "3d7cd3f701729b5538ed22c652d319ed3d48acc25cf7af45b5e66af2ebb1b6b3": {
+          "added": 1798757297000,
+          "file": {
+            "name": "/org.sysreplace.launcher_10.apk",
+            "sha256": "3d7cd3f701729b5538ed22c652d319ed3d48acc25cf7af45b5e66af2ebb1b6b3",
+            "size": 1150772
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.7",
+            "versionCode": 10,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.EXPAND_STATUS_BAR"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER_HINTS"
+              },
+              {
+                "name": "android.permission.SET_WALLPAPER"
+              },
+              {
+                "name": "org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.maps": {
+      "metadata": {
+        "added": 1798807846000,
+        "lastUpdated": 1798843202000,
+        "summary": {
+          "en-US": "OpenStreetMap maps, search and directions, with no account"
+        },
+        "description": {
+          "en-US": "<p>A simple map app with no account: OpenStreetMap maps, search and directions.</p>\n<ul>\n<li>OpenStreetMap map that follows the dark theme</li>\n<li>Search places and addresses; long-press anywhere for the address</li>\n<li>Directions by car, bike or on foot, with distance, time and steps</li>\n<li>Your location, and places opened from other apps (geo: links)</li>\n<li>Map data © OpenStreetMap contributors; map images, search and directions from OpenStreetMap servers, which you can change in Settings</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n"
+        }
+      },
+      "versions": {
+        "e0276e3b4102b9a1005bc8c780e51c0419ccc2eb3eb3c276ca2ca285d469ac5c": null,
+        "ad0b1a6b006f61464c1109c3c40a0a6aea9b225c4458023d58a828356466fe6a": null,
+        "39b4f476c19842c826a10bafda4e5b2d9663ccad3c733cd87d1b9265d114c7b9": {
+          "added": 1798843202000,
+          "file": {
+            "name": "/org.sysreplace.maps_5.apk",
+            "sha256": "39b4f476c19842c826a10bafda4e5b2d9663ccad3c733cd87d1b9265d114c7b9",
+            "size": 1103719
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 5,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "eb4166836ee70473efc559205da3fed30b300a3dd53db15c829e8a1379f7aa54": {
+          "added": 1798807846000,
+          "file": {
+            "name": "/org.sysreplace.maps_4.apk",
+            "sha256": "eb4166836ee70473efc559205da3fed30b300a3dd53db15c829e8a1379f7aa54",
+            "size": 1153921
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+              },
+              {
+                "name": "android.permission.SEND_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "android.permission.ANSWER_PHONE_CALLS"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.READ_CALL_LOG"
+              },
+              {
+                "name": "org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.notes": {
+      "metadata": {
+        "added": 1798805620000,
+        "lastUpdated": 1798843203000
+      },
+      "versions": {
+        "ad9aab769601319cfde54c0b624bdf0e195252477615561a861fce50d7a734ff": null,
+        "ae264e0c18e64b8a37b5b96981b0504b08a683f838d2730a816d19e0aa0a2dae": null,
+        "03c9cdeabd6ff3b356558afbfb135d93e7104e792f4493af04f353e916b0d2da": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.notes_9.apk",
+            "sha256": "03c9cdeabd6ff3b356558afbfb135d93e7104e792f4493af04f353e916b0d2da",
+            "size": 1214499
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "219e620741a02e7de86710bcdb5e1073b6b78110e56ebee700cc33f58f311aaf": {
+          "added": 1798805620000,
+          "file": {
+            "name": "/org.sysreplace.notes_8.apk",
+            "sha256": "219e620741a02e7de86710bcdb5e1073b6b78110e56ebee700cc33f58f311aaf",
+            "size": 1214257
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.paint": {
+      "metadata": {
+        "added": 1798843203000,
+        "categories": [
+          "Graphics"
+        ],
+        "issueTracker": "https://github.com/systemreplacements/Draw/issues",
+        "lastUpdated": 1798845632000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/systemreplacements/Draw",
+        "webSite": "https://github.com/systemreplacements/Draw",
+        "featureGraphic": {
+          "en-US": {
+            "name": "/org.sysreplace.paint/en-US/featureGraphic_fnw3FrxZ8AlO7-cf3RDqdrPK0zRC6JrGHRRxsaKAgaY=.png",
+            "sha256": "7e7c3716bc59f0094eefe71fdd10ea76b3cad33442e89ac61d1471b1a28081a6",
+            "size": 22432
+          }
+        },
+        "authorName": "systemreplacements",
+        "name": {
+          "en-US": "Paint"
+        },
+        "summary": {
+          "en-US": "Draw and paint with layers, brushes, fill and undo"
+        },
+        "description": {
+          "en-US": "<p>A drawing app with the controls where you expect them on a phone: tools along the bottom, brush size and opacity as tall sliders on the side with the eyedropper between them, and the tool's own options on top.</p>\n<ul>\n<li>Brushes: pen, pencil, marker, soft brush, airbrush and calligraphy, each with its own size and opacity; the eraser can use any of them</li>\n<li>Stabilizer for steady lines, and pen pressure with a stylus</li>\n<li>Layers: add, duplicate, merge, reorder, hide, opacity, blend modes, lock transparency, add a picture as a layer</li>\n<li>Fill with tolerance, on one layer or looking at all of them</li>\n<li>Two fingers move, zoom and turn the canvas; tap with two fingers to undo and three to redo</li>\n<li>Undo and redo, plus mirror the view to check your drawing</li>\n<li>Canvas sizes from your screen to A4 and your own, on white or transparent paper</li>\n<li>Saves by itself; export as PNG to Pictures/Paint</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.sysreplace.paint/en-US/icon_JH161TaL8n6j6QxEnggF6wD_ssOQqkNIvs6pKiRKTn4=.png",
+            "sha256": "247d7ad5368bf27ea3e90c449e0805eb00ffb2c390aa4348becea92a244a4e7e",
+            "size": 14832
+          }
+        },
+        "preferredSigner": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+      },
+      "versions": {
+        "7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.paint_3.apk",
+            "sha256": "7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b",
+            "size": 1183739
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        },
+        "fec952aaa1ac69c5583b347ac61d33ac739b64d8400442ee2998cd631e94f4a8": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.paint_2.apk",
+            "sha256": "fec952aaa1ac69c5583b347ac61d33ac739b64d8400442ee2998cd631e94f4a8",
+            "size": 1183569
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.1",
+            "versionCode": 2,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.phone": {
+      "metadata": {
+        "added": 1798757297000,
+        "lastUpdated": 1798843203000
+      },
+      "versions": {
+        "b5d957755ac1673cc2b4cf700edc6544d8418891e9788e96b1ebf40327354a1b": null,
+        "b2c1ae7bd478bec8246338e8ddbf643ddc7b3038ea3bfe0b2e2585abda425813": null,
+        "4bebba1fee026fdd6a8d6e634e9706f7951c03bbbaf2e1dcbf4b79a6c07687ae": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.phone_7.apk",
+            "sha256": "4bebba1fee026fdd6a8d6e634e9706f7951c03bbbaf2e1dcbf4b79a6c07687ae",
+            "size": 1166593
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.READ_CONTACTS"
+              },
+              {
+                "name": "android.permission.WRITE_CONTACTS"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.READ_CALL_LOG"
+              },
+              {
+                "name": "android.permission.WRITE_CALL_LOG"
+              },
+              {
+                "name": "android.permission.READ_SMS"
+              },
+              {
+                "name": "android.permission.SEND_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_MMS"
+              },
+              {
+                "name": "android.permission.WRITE_SMS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "2418df2698dd75accb8056b2c243d8a90931dffc66b937d98cc5b4dc222302ef": {
+          "added": 1798757297000,
+          "file": {
+            "name": "/org.sysreplace.phone_6.apk",
+            "sha256": "2418df2698dd75accb8056b2c243d8a90931dffc66b937d98cc5b4dc222302ef",
+            "size": 1166295
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.READ_CONTACTS"
+              },
+              {
+                "name": "android.permission.WRITE_CONTACTS"
+              },
+              {
+                "name": "android.permission.CALL_PHONE"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.READ_CALL_LOG"
+              },
+              {
+                "name": "android.permission.WRITE_CALL_LOG"
+              },
+              {
+                "name": "android.permission.READ_SMS"
+              },
+              {
+                "name": "android.permission.SEND_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.RECEIVE_MMS"
+              },
+              {
+                "name": "android.permission.WRITE_SMS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.recorder": {
+      "metadata": {
+        "added": 1798843203000,
+        "lastUpdated": 1798845632000
+      },
+      "versions": {
+        "5e85d74aa395ffd92cbfeed25872fa8298f8fe632cef6c6399f9fe894717fd9c": null,
+        "b47e45cec901a406d94bfdce45eb1d9f7c6d7daebb69964a7f3b9351ec895dcd": null,
+        "75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.recorder_10.apk",
+            "sha256": "75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7",
+            "size": 919402
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.6",
+            "versionCode": 10,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              },
+              {
+                "name": "org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "bd6da31d6b259abaee5acf7058208f7418733e609359acccbc66b67e7e87f084": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.recorder_9.apk",
+            "sha256": "bd6da31d6b259abaee5acf7058208f7418733e609359acccbc66b67e7e87f084",
+            "size": 902043
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 9,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              },
+              {
+                "name": "org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.settings": {
+      "metadata": {
+        "added": 1798840618000,
+        "lastUpdated": 1798843203000
+      },
+      "versions": {
+        "47c789fb9fbdcb617bdb292b3a676fe3b614fd6e1c331f4be1098e7617154743": null,
+        "3116f0fd7559b3f7fad23ca60f6315d0259b805bf60bf3f2dd3cb333b06e2d5f": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.settings_4.apk",
+            "sha256": "3116f0fd7559b3f7fad23ca60f6315d0259b805bf60bf3f2dd3cb333b06e2d5f",
+            "size": 1474169
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.WRITE_SETTINGS"
+              },
+              {
+                "name": "org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        },
+        "cdc7be76aa85ceedadf128cb0f35fea4b37e0e0105e4026b56c5ae01cbe6322a": {
+          "added": 1798840618000,
+          "file": {
+            "name": "/org.sysreplace.settings_3.apk",
+            "sha256": "cdc7be76aa85ceedadf128cb0f35fea4b37e0e0105e4026b56c5ae01cbe6322a",
+            "size": 1473835
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.WRITE_SETTINGS"
+              },
+              {
+                "name": "org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.store": {
+      "metadata": {
+        "added": 1798843203000,
+        "lastUpdated": 1798845633000,
+        "featureGraphic": {
+          "en-US": {
+            "name": "/org.sysreplace.store/en-US/featureGraphic_90VBGTShAAZMOoE88XiSLbMNu50zVyRQn7JMhDmJPu8=.png",
+            "sha256": "f745411934a100064c3a813cf178922db30dbb9d335724509fb24c8439893eef",
+            "size": 22836
+          }
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.sysreplace.store/en-US/icon_C27DYN1Cpf-Tr7JAYqyqlf96XY_hH2KYmWow6MbMFt0=.png",
+            "sha256": "0b6ec360dd42a5ff93afb24062acaa95ff7a5d8fe11f6298996a30e8c6cc16dd",
+            "size": 12536
+          }
+        }
+      },
+      "versions": {
+        "741c4d219e3b7eeb0175974340b6c9476d8da3f242bc804001f548b77a67bc06": null,
+        "25826af14253f7127d41bc9470b86f47e2db2aa852ce32f853ec37af9a33d0fe": null,
+        "3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9": {
+          "added": 1798845633000,
+          "file": {
+            "name": "/org.sysreplace.store_8.apk",
+            "sha256": "3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9",
+            "size": 1168041
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.7",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "ee8d37c2641b41daf71c0fe09fce696ef542dfcb788082308392e8438a1892ab": {
+          "added": 1798843203000,
+          "file": {
+            "name": "/org.sysreplace.store_7.apk",
+            "sha256": "ee8d37c2641b41daf71c0fe09fce696ef542dfcb788082308392e8438a1892ab",
+            "size": 1167587
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.6",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.viewer": {
+      "metadata": {
+        "added": 1798843204000,
+        "lastUpdated": 1798845633000,
+        "featureGraphic": {
+          "en-US": {
+            "name": "/org.sysreplace.viewer/en-US/featureGraphic_v_qu0nd_4f8nyJb0gtTgrM_dfJDqxRzIJ3lxkz5O4WU=.png",
+            "sha256": "bffaaed2777fe1ff27c896f482d4e0accfdd7c90eac51cc8277971933e4ee165",
+            "size": 26182
+          }
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.sysreplace.viewer/en-US/icon_xc2v_0vN1T9_spUUsHRQ5KPoc5tNH0KWl6Lj5s05YF0=.png",
+            "sha256": "c5cdafff4bcdd53f7fb29514b07450e4a3e8739b4d1f429697a2e3e6cd39605d",
+            "size": 15290
+          }
+        }
+      },
+      "versions": {
+        "a04a451b3e20f3899744a7a3fa0c2301af89529c5f4fec59e366ef9184bcf130": null,
+        "91ab3758af9b3a0e53e350d9aee6719c2606e86a8965811abf75015ec94b9172": null,
+        "6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e": {
+          "added": 1798845633000,
+          "file": {
+            "name": "/org.sysreplace.viewer_8.apk",
+            "sha256": "6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e",
+            "size": 1084039
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "9ab494e0d3169812a5dfa5d04663a94a27ef0e4f529dd6b9a29872a4e1d21355": {
+          "added": 1798843204000,
+          "file": {
+            "name": "/org.sysreplace.viewer_7.apk",
+            "sha256": "9ab494e0d3169812a5dfa5d04663a94a27ef0e4f529dd6b9a29872a4e1d21355",
+            "size": 1084577
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.4",
+            "versionCode": 7,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

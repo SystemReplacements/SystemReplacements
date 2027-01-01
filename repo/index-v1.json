@@ -1,0 +1,1828 @@
+{
+  "repo": {
+    "timestamp": 1798845634000,
+    "version": 20002,
+    "name": "System Replacements",
+    "icon": "icon.png",
+    "address": "https://raw.githubusercontent.com/SystemReplacements/SystemReplacements/fdroid/repo",
+    "description": "Simple, open source replacements for the system apps on Xiaomi phones: calculator, camera, cleaner, compass, files, keyboard, launcher, notes, phone, recorder, viewer and an app manager. No ads, no tracking, no internet access."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Science & Education"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Calculator/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Calculator",
+      "webSite": "https://github.com/systemreplacements/Calculator",
+      "added": 1798757295000,
+      "packageName": "org.sysreplace.calculator",
+      "lastUpdated": 1798843201000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A calculator that does the everyday sums well, with keys big enough to hit.</p>\n<ul>\n<li>Brackets, percent, square root and powers</li>\n<li>History of your calculations, kept until you clear it</li>\n<li>Keypad sized for phones and tablets, upright or sideways</li>\n<li>Optional vibration on key press and fixed decimal places</li>\n<li>Light and dark theme</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_hi_yPhOdVMqFax9zXdHvb33m8H0P9zPrjMmaPdZcx-g=.png",
+          "icon": "icon_rJ3ajB06J0bnRgDlE1gVzVJZHr8IKO31WgGP4IabYMQ=.png",
+          "name": "Calculator",
+          "summary": "A clear calculator with a big keypad and your calculation history",
+          "whatsNew": "1.0.4 \u00b7 1 Jan 2027\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionCode": "7",
+      "issueTracker": "https://github.com/systemreplacements/Camera/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Camera",
+      "webSite": "https://github.com/systemreplacements/Camera",
+      "added": 1798757295000,
+      "packageName": "org.sysreplace.camera",
+      "lastUpdated": 1798843201000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Point, tap, done: a plain camera for photos and videos.</p>\n<ul>\n<li>Photo and video, front and back camera</li>\n<li>Flash (off, auto, on) and a light for videos</li>\n<li>Self-timer, grid lines, tap to focus, pinch or tap to zoom</li>\n<li>Quick Settings tile to open the camera from anywhere</li>\n<li>Can be chosen as the camera for shortcuts where the phone allows it (on Android 11 and later, other apps' photo requests go only to the built-in camera)</li>\n<li>Saves to DCIM/Camera</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_bNe6Cvdm7zw_CIOZIMwcCHsIv5JynPwAJpvbx-iP2rE=.png",
+          "icon": "icon_b8-DvlaDWJ4yVTkID69iBHpB4FEGcN-vC1DK8yCmGPA=.png",
+          "name": "Camera",
+          "summary": "A simple camera for photos and videos, with a Quick Settings tile",
+          "whatsNew": "1.0.4 \u00b7 1 Jan 2027\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Cleaner/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Cleaner",
+      "webSite": "https://github.com/systemreplacements/Cleaner",
+      "added": 1798757296000,
+      "packageName": "org.sysreplace.cleaner",
+      "lastUpdated": 1798843201000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Tick what to clean and press Clean. Every action first shows exactly which files it will delete.</p>\n<ul>\n<li>App cache of all apps at once (with Shizuku)</li>\n<li>Leftover folders of apps you removed, including Android/data and obb with Shizuku</li>\n<li>Trash, temporary files, empty folders and installer files (APK)</li>\n<li>Duplicate and large files, which you pick yourself</li>\n<li>Unused apps and the biggest apps</li>\n<li>Disk usage: pick a folder to see what takes up space, biggest first</li>\n<li>With Shizuku it also gives itself the file and usage access it needs, so there are no trips to Settings</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_37DqsyrG4m8XdfvfsZw2cvMab5YKSkmyETSYRkMkBww=.png",
+          "icon": "icon_PpJ1wGpduUhqX6ANPrNSlGIhUAEk7BdvRkdrdbYToTo=.png",
+          "name": "Cleaner",
+          "summary": "Frees space: app cache, leftovers, trash, temporary, duplicate and large files",
+          "whatsNew": "1.0.4 \u00b7 1 Jan 2027\nDisk usage: tap a file to open it (in Viewer when it can) or show it in Files, as well as delete it.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Time"
+      ],
+      "suggestedVersionCode": "4",
+      "issueTracker": "https://github.com/systemreplacements/Clock/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Clock",
+      "webSite": "https://github.com/systemreplacements/Clock",
+      "added": 1798843201000,
+      "packageName": "org.sysreplace.clock",
+      "lastUpdated": 1798845632000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Alarms that ring on time, and the clock, timer and stopwatch you reach for every day.</p>\n<ul>\n<li>Alarms: once or on the days you choose, with a label and vibration; snooze or stop from the lock screen</li>\n<li>Rings on time even in battery saving, starts quietly and gets louder (can be turned off), stops by itself after the time you choose</li>\n<li>Your own alarm sound from the phone's sounds</li>\n<li>World clock: add cities and see their time and how far ahead or behind they are</li>\n<li>Timer with a keypad and quick 1\u201330 minute buttons; rings even with the app closed</li>\n<li>Stopwatch with laps that keeps counting with the app closed</li>\n<li>Other apps can set alarms and timers in it (assistants, the launcher's next alarm)</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_SLkgXeLWFXAvkRgKCvMioO9vtVh4I9XPIKkolQqrb_Q=.png",
+          "icon": "icon_qV6Ih3wYDjKceJqaMtcL6raLGVBi9ocy2k50U0OLQ7M=.png",
+          "name": "Clock",
+          "summary": "Alarms, world clock, timer and stopwatch in one simple app",
+          "whatsNew": "1.0.3 \u00b7 2 Jan 2027\nSetting a timer works like setting an alarm: scroll the hours, minutes and seconds, and it starts from the last timer you used.\nStopwatch: Lap and Reset are now a round icon button (flag, circular arrow) next to Start/Pause.\nAlarms: choose Once or Always. Always rings on the days you pick every week (or every day if you pick none); Once rings one time on each picked day, then turns off.\nHold an alarm to delete it (the Delete button in the alarm window is gone).\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Navigation"
+      ],
+      "suggestedVersionCode": "7",
+      "issueTracker": "https://github.com/systemreplacements/Compass/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Compass",
+      "webSite": "https://github.com/systemreplacements/Compass",
+      "added": 1798757296000,
+      "packageName": "org.sysreplace.compass",
+      "lastUpdated": 1798843202000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A compass that reads your phone's magnetic sensor, and nothing else.</p>\n<ul>\n<li>Smooth or fast needle, your choice</li>\n<li>Keeps the screen on while open (can be turned off)</li>\n<li>Light and dark theme</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_17Y685Hj-GtKlLAV3bxqbX-N3gys6ngGHpDBBPNR_xw=.png",
+          "icon": "icon_cvw5P7rbdeiamPc0r8XfNMiV3A6WPZ_dso4oT363Y1s=.png",
+          "name": "Compass",
+          "summary": "A clean compass that keeps the screen on while you use it",
+          "whatsNew": "1.0.3 \u00b7 1 Jan 2027\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Files/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Files",
+      "webSite": "https://github.com/systemreplacements/Files",
+      "added": 1798757296000,
+      "packageName": "org.sysreplace.files",
+      "lastUpdated": 1798843202000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A file manager for your phone's storage, with a classic two-panel view for moving files around.</p>\n<ul>\n<li>Browse folders, with shortcuts to Download, DCIM, Pictures and more</li>\n<li>Commander tab: two folders side by side; copy or move the selected files to the other panel, with progress and a choice when a file already exists</li>\n<li>Long-press to select: copy, move, rename, delete</li>\n<li>New folder, search in a folder, sort by name, date or size, hidden files</li>\n<li>Open files with any app; other apps can pick a file from Files (a wallpaper, an attachment)</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_t27M2-ZFKfdZxC2s_d9opHJ-z3yfn-zzqOlYdNjkZq8=.png",
+          "icon": "icon_GElYBnvq58fXsFUEiGoBYdz04cg4Uoj0lIkqQN6VJlw=.png",
+          "name": "Files",
+          "summary": "File manager with a two-panel Commander view: copy, move, rename, delete",
+          "whatsNew": "1.0.6 \u00b7 1 Jan 2027\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Keyboard/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Keyboard",
+      "webSite": "https://github.com/systemreplacements/Keyboard",
+      "added": 1798807846000,
+      "packageName": "org.sysreplace.keyboard",
+      "lastUpdated": 1798843202000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A light keyboard that learns your words on your phone, and only there.</p>\n<ul>\n<li>Word suggestions in English and Polish (over 400,000 built-in words), plus the words you use, learned only on your phone</li>\n<li>Hold a key for Polish letters and accents (\u0105 \u0107 \u0119 \u0142 \u0144 \u00f3 \u015b \u017a \u017c), numbers and symbols</li>\n<li>Slide on the space bar to move the cursor; slide left from Delete to delete whole words</li>\n<li>Emoji, grouped, with your recent ones first</li>\n<li>Clipboard history: tap to paste, pin what you want to keep</li>\n<li>Editing bar: select all, copy, paste, undo, cursor keys</li>\n<li>Themes: like the app (light or dark), Blue, Light blue or Space</li>\n<li>Number row, key hints, key height, sound and vibration options</li>\n<li>Number pad in number fields; \"@\" and \"/\" in email and web address fields</li>\n<li>Nothing is learned in password fields and incognito tabs</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n<p>Suggestion word lists made from <a href=\"https://github.com/hermitdave/FrequencyWords\">FrequencyWords</a> by Hermit Dave (CC BY-SA 4.0).</p>\n",
+          "featureGraphic": "featureGraphic_7ygy3zJCmfKlaSmSeiKn2Yl0uE1lhbRfQSAecV01PVI=.png",
+          "icon": "icon_ZtmgkKdk6V2VSzuGcylBM1vxaRq_0ZIjP8fjR9JWokU=.png",
+          "name": "Keyboard",
+          "summary": "Keyboard with suggestions, Polish letters, emoji and clipboard history",
+          "whatsNew": "1.0.6 \u00b7 1 Jan 2027\nAutocorrection: a mistyped word is fixed when you press space or punctuation, and missing Polish letters are added (zolw \u2192 \u017c\u00f3\u0142w). Backspace right after puts back what you typed. Choose Off, Mild, Normal or Strong in Suggestions.\nKeys are easier to hit: the gaps between keys count now, and a tap near a key's edge goes to the key next to it when that fits the word far better.\nNo more big white typing box in landscape (streaming apps' search on tablets).\nSettings: About and Help "
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Theming"
+      ],
+      "suggestedVersionCode": "11",
+      "issueTracker": "https://github.com/systemreplacements/Launcher/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Launcher",
+      "webSite": "https://github.com/systemreplacements/Launcher",
+      "added": 1798757297000,
+      "packageName": "org.sysreplace.launcher",
+      "lastUpdated": 1798843202000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A light, quick home screen that looks like the rest of System Replacements.</p>\n<ul>\n<li>Pages of apps, a dock and a search bar</li>\n<li>App drawer with search and an A\u2013Z scroller, or none: every app on the home screen, new apps added automatically</li>\n<li>Folders: drop one app on another</li>\n<li>Widgets, and app shortcuts on long press</li>\n<li>Date and next alarm at the top</li>\n<li>Swipe down for notifications, double tap to lock</li>\n<li>Wallpaper from your wallpaper apps or any picture in Files</li>\n<li>Grid and icon size (bigger grid on tablets), hidden apps, themed icons, lock the layout</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_HXGO6WzdugBDWs4H9LDOY3kwP8DUrMoOCqBxbv2oDQ0=.png",
+          "icon": "icon_-QRsRY9UGWN-hDfDZdlB9TpWfKlvwnqxEqzPD4vxovI=.png",
+          "name": "Launcher",
+          "summary": "Home screen with pages, dock, folders and widgets; app drawer optional",
+          "whatsNew": "1.0.8 \u00b7 1 Jan 2027\nSettings button next to the app drawer's search bar.\nRemoved the letter strip on the right of the app drawer.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Navigation"
+      ],
+      "suggestedVersionCode": "5",
+      "issueTracker": "https://github.com/systemreplacements/Map/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Map",
+      "webSite": "https://github.com/systemreplacements/Map",
+      "added": 1798807846000,
+      "packageName": "org.sysreplace.maps",
+      "lastUpdated": 1798843202000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A simple map app with no account: OpenStreetMap maps, search and directions.</p>\n<ul>\n<li>OpenStreetMap map that follows the dark theme</li>\n<li>Search places and addresses; long-press anywhere for the address</li>\n<li>Directions by car, bike or on foot, with distance, time and steps</li>\n<li>Your location, and places opened from other apps (geo: links)</li>\n<li>Map data \u00a9 OpenStreetMap contributors; map images, search and directions from OpenStreetMap servers, which you can change in Settings</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_ut40NZxRQ1X_jcKYKavOwPQGgrEWxzOni4HsAChYBtI=.png",
+          "icon": "icon_u1S5OcYil5Ub8hmt5pq6MHoHKKWNHTfIViwqi0BbvN4=.png",
+          "name": "Maps",
+          "summary": "OpenStreetMap maps, search and directions, with no account",
+          "whatsNew": "1.0.4 \u00b7 1 Jan 2027\nPeople is coming back later in a new form: the old location sharing by text message is removed, and Maps no longer asks for SMS, call or background location permissions.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Writing"
+      ],
+      "suggestedVersionCode": "9",
+      "issueTracker": "https://github.com/systemreplacements/Notes/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Notes",
+      "webSite": "https://github.com/systemreplacements/Notes",
+      "added": 1798805620000,
+      "packageName": "org.sysreplace.notes",
+      "lastUpdated": 1798843203000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Notes without the clutter: a list and an editor.</p>\n<ul>\n<li>Write, pin, search and share notes</li>\n<li>Text shared from other apps becomes a new note</li>\n<li>Sort by last edited, date created or title</li>\n<li>Adjustable text size, optional confirmation before deleting</li>\n<li>Light and dark theme</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_uoGKHvfdWsC7UUF4yFY_z8rfAVnS2vXURwifAQsSQyg=.png",
+          "icon": "icon_iImDtsTb41UkTXRTlJhD1BO4H6VnVGI8_cr0wxV1U3k=.png",
+          "name": "Notes",
+          "summary": "Simple notes: write, pin, search and share",
+          "whatsNew": "1.0.5 \u00b7 1 Jan 2027\nRemoved the test accounts and sync: notes stay only on your phone.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Graphics"
+      ],
+      "suggestedVersionCode": "3",
+      "issueTracker": "https://github.com/systemreplacements/Draw/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Draw",
+      "webSite": "https://github.com/systemreplacements/Draw",
+      "added": 1798843203000,
+      "packageName": "org.sysreplace.paint",
+      "lastUpdated": 1798845632000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A drawing app with the controls where you expect them on a phone: tools along the bottom, brush size and opacity as tall sliders on the side with the eyedropper between them, and the tool's own options on top.</p>\n<ul>\n<li>Brushes: pen, pencil, marker, soft brush, airbrush and calligraphy, each with its own size and opacity; the eraser can use any of them</li>\n<li>Stabilizer for steady lines, and pen pressure with a stylus</li>\n<li>Layers: add, duplicate, merge, reorder, hide, opacity, blend modes, lock transparency, add a picture as a layer</li>\n<li>Fill with tolerance, on one layer or looking at all of them</li>\n<li>Two fingers move, zoom and turn the canvas; tap with two fingers to undo and three to redo</li>\n<li>Undo and redo, plus mirror the view to check your drawing</li>\n<li>Canvas sizes from your screen to A4 and your own, on white or transparent paper</li>\n<li>Saves by itself; export as PNG to Pictures/Paint</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_fnw3FrxZ8AlO7-cf3RDqdrPK0zRC6JrGHRRxsaKAgaY=.png",
+          "icon": "icon_JH161TaL8n6j6QxEnggF6wD_ssOQqkNIvs6pKiRKTn4=.png",
+          "name": "Paint",
+          "summary": "Draw and paint with layers, brushes, fill and undo",
+          "whatsNew": "1.0.2 \u00b7 2 Jan 2027\nAll drawings in the gallery are the same size squares.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Phone & SMS"
+      ],
+      "suggestedVersionCode": "7",
+      "issueTracker": "https://github.com/systemreplacements/Phone/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Phone",
+      "webSite": "https://github.com/systemreplacements/Phone",
+      "added": 1798757297000,
+      "packageName": "org.sysreplace.phone",
+      "lastUpdated": 1798843203000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Your phone, contacts and text messages together, in one light app.</p>\n<ul>\n<li>Dialer that finds contacts as you type numbers or letters (T9)</li>\n<li>Call screen with mute, speaker, Bluetooth, keypad and hold; pick a SIM when you have two</li>\n<li>Call history, with blocking of unwanted numbers</li>\n<li>Contacts: favourites, search, add and edit</li>\n<li>Text messages with reply from the notification; received picture messages</li>\n<li>Optional call recording (off by default) with a Recordings tab and automatic deletion after a time you choose. Android lets apps record only the microphone, so the other person is clear only on speaker</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_suzgKFli0CMjaQ1MVpp3VWHLp-RoCB1sCxDFDplL5kY=.png",
+          "icon": "icon_ln_L8jC1zqZVLITSKnBj3UV61dFPzw0dgHVNbKaG-EQ=.png",
+          "name": "Phone",
+          "summary": "Calls, contacts and text messages in one simple app, dual SIM ready",
+          "whatsNew": "1.0.4 \u00b7 1 Jan 2027\nWithout a SIM card: a \"You don't have a SIM card yet\" note instead of the default-app request, and the button at the bottom right is greyed out on every tab.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionCode": "10",
+      "issueTracker": "https://github.com/systemreplacements/Recorder/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Recorder",
+      "webSite": "https://github.com/systemreplacements/Recorder",
+      "added": 1798843203000,
+      "packageName": "org.sysreplace.recorder",
+      "lastUpdated": 1798845632000,
+      "localized": {
+        "en-US": {
+          "description": "<p>One big button to record sound or the screen, and your recordings to play back.</p>\n<ul>\n<li>Sound: keeps recording with the screen off</li>\n<li>Screen (Android 10+): records what's on screen while you use other apps, with system sounds (apps, videos, games), the microphone, both or no sound; 720p or 1080p, 30 or 60 frames a second</li>\n<li>Screen record tile in Quick Settings to start and stop from anywhere</li>\n<li>Screen recordings go to Movies/Screen recordings, where your gallery finds them; play or delete them in the app</li>\n<li>Low, standard or high quality; mono or stereo</li>\n<li>Normal, voice (noise reduction) or unprocessed microphone</li>\n<li>Light and dark theme</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_SOSrtM09H1HgcNQ_VGxbIsIZXGZqVHp_KI3q9wSej14=.png",
+          "icon": "icon_ZXTeQaovSOwgTkTwUIutQqNRf5Pz2gCY8knOeVRmHCg=.png",
+          "name": "Recorder",
+          "summary": "Voice and screen recorder: keeps going with the screen off or in other apps",
+          "whatsNew": "1.0.6 \u00b7 2 Jan 2027\nVoice recordings are now saved in Recordings/Voice, where Files and other apps see them. Older recordings move there by themselves.\nPlay opens a recording in Viewer; the new folder button shows it in Files. Screen recordings have both buttons too.\nScreen tab: no more Quick Settings button, and a shorter note when there are no recordings.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "4",
+      "issueTracker": "https://github.com/systemreplacements/Settings/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Settings",
+      "webSite": "https://github.com/systemreplacements/Settings",
+      "added": 1798840618000,
+      "packageName": "org.sysreplace.settings",
+      "lastUpdated": 1798843203000,
+      "localized": {
+        "en-US": {
+          "description": "<p>Your phone's settings in one plain, searchable app, without accounts, Google services or emergency screens you never use. Every installed app is part of it too.</p>\n<ul>\n<li>Network, connected devices, notifications, display, sound, battery, storage, location, security, screen time, accessibility, system and About phone</li>\n<li>Search every setting from the top of the app</li>\n<li>Brightness, screen timeout, rotation, sounds and more change right in the app after you allow \"Modify system settings\"; with Shizuku, settings Android keeps for itself too (Wi-Fi, mobile data, battery saver, animations and more)</li>\n<li>Anything the app can't change opens the right page of Android's settings</li>\n<li>Default apps: home screen, browser, phone and SMS</li>\n<li>Apps: every app in one list. Uninstall, disable, force stop and clear data; permissions, background running and special access (Shizuku); select many apps at once; export an APK</li>\n<li>What each preinstalled app does and how safe it is to remove (Recommended, Advanced, Expert, Unsafe), from the <a href=\"https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation\">Universal Android Debloater</a> list (GPL-3.0), built in</li>\n<li>Privacy check: risky apps, and who can use the camera, location, microphone and more</li>\n</ul>\n<p>Replaces App manager: install Settings, then uninstall App manager.</p>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_VHrNFfVVZ1hYdqLnvu8QyztXpp19mo6RMupby_c8weU=.png",
+          "icon": "icon_tJYEs3ycfaus7DNO7uQTjbZugD8e3fEs5fstPPTnqCg=.png",
+          "name": "Settings",
+          "summary": "Your phone's settings and every app in one place, with Shizuku for the rest",
+          "whatsNew": "1.0.3 \u00b7 1 Jan 2027\nUninstalling with Shizuku now goes straight through Android's package installer, the way Canta does it, so it works on phones where the command didn't (like HyperOS). The old way is still tried if that fails.\nSettings: About and Help & info are now one section, Help and info. The Donate link is gone.\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "System"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Store/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Store",
+      "webSite": "https://github.com/systemreplacements/Store",
+      "added": 1798843203000,
+      "packageName": "org.sysreplace.store",
+      "lastUpdated": 1798845633000,
+      "localized": {
+        "en-US": {
+          "description": "<p>An app store for F-Droid repositories, laid out like the F-Droid app.</p>\n<ul>\n<li>Comes with F-Droid, System Replacements, IzzyOnDroid, microG and Guardian Project; add any other repository by address and fingerprint, a link or a QR code</li>\n<li>Opens on Updates: \"Update all\", or one app at a time; apps it installed update without asking again on Android 12 and later</li>\n<li>Store tab: categories sorted into groups, each opening its apps, and search</li>\n<li>App pages with screenshots, description, links, permissions, anti-features and every version; tap the author to see all their apps</li>\n<li>Every app list is checked against its repository's key, and every download against its checksum</li>\n<li>A notification when a System Replacements app has an update (checked every hour, only that repository; can be turned off); other repositories are checked when you open Store</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_90VBGTShAAZMOoE88XiSLbMNu50zVyRQn7JMhDmJPu8=.png",
+          "icon": "icon_C27DYN1Cpf-Tr7JAYqyqlf96XY_hH2KYmWow6MbMFt0=.png",
+          "name": "Store",
+          "summary": "App store for F-Droid repositories: F-Droid, IzzyOnDroid and more",
+          "whatsNew": "1.0.7 \u00b7 2 Jan 2027\nIcon: the bag and its handles are one piece again (no thin gap between them).\n"
+        }
+      }
+    },
+    {
+      "authorName": "systemreplacements",
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionCode": "8",
+      "issueTracker": "https://github.com/systemreplacements/Viewer/issues",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/systemreplacements/Viewer",
+      "webSite": "https://github.com/systemreplacements/Viewer",
+      "added": 1798843204000,
+      "packageName": "org.sysreplace.viewer",
+      "lastUpdated": 1798845633000,
+      "localized": {
+        "en-US": {
+          "description": "<p>A small viewer for the files you open from other apps or pick yourself.</p>\n<ul>\n<li>Photos: pinch or double-tap to zoom, animated GIFs</li>\n<li>Videos with play, pause and seek; optional repeat</li>\n<li>Music with cover, title, seek and 10-second skips</li>\n<li>PDFs: scroll the pages, zoom in</li>\n<li>Text and code: read, edit and save; new text files</li>\n<li>Open a file with another app</li>\n</ul>\n<p>Part of <a href=\"https://github.com/systemreplacements/SystemReplacements\">System Replacements</a>: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.</p>\n<p>No ads, no tracking, no account.</p>\n",
+          "featureGraphic": "featureGraphic_v_qu0nd_4f8nyJb0gtTgrM_dfJDqxRzIJ3lxkz5O4WU=.png",
+          "icon": "icon_xc2v_0vN1T9_spUUsHRQ5KPoc5tNH0KWl6Lj5s05YF0=.png",
+          "name": "Viewer",
+          "summary": "Opens photos, videos, music, PDFs and text files",
+          "whatsNew": "1.0.5 \u00b7 2 Jan 2027\nNew icon: the small highlight in the eye is gone.\n"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "org.sysreplace.calculator": [
+      {
+        "added": 1798843201000,
+        "apkName": "org.sysreplace.calculator_8.apk",
+        "hash": "e39982a151a9e4023a59b03973e5d792fedb27bf9b1bb5dc1b6f20aa029bcdcc",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.calculator",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 868925,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.4"
+      },
+      {
+        "added": 1798757295000,
+        "apkName": "org.sysreplace.calculator_7.apk",
+        "hash": "8eb9b6c196b730d547856a987eb7ae5686edb0ab4bdf01849e36641a48bbc41e",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.calculator",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 868723,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.3"
+      }
+    ],
+    "org.sysreplace.camera": [
+      {
+        "added": 1798843201000,
+        "apkName": "org.sysreplace.camera_7.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "bd1f3f7070ea57c5c3e556fcdfe1f5565b763e0cc6bf3ee366c1b725b241d9f3",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.camera",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1797213,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.4"
+      },
+      {
+        "added": 1798757295000,
+        "apkName": "org.sysreplace.camera_6.apk",
+        "features": [
+          "android.hardware.camera.any"
+        ],
+        "hash": "7f1f1913aa33b17fa0a879d0a1719429134bad756b4759b5d6e159062a0a0c28",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.camera",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1797011,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.0.3"
+      }
+    ],
+    "org.sysreplace.cleaner": [
+      {
+        "added": 1798843201000,
+        "apkName": "org.sysreplace.cleaner_8.apk",
+        "hash": "442e753951f32fd8c8c512c4ef2e2e1eaaccb99a1568e7c03a1d5e0ace3714a1",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.cleaner",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 982909,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "moe.shizuku.manager.permission.API_V23",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.4"
+      },
+      {
+        "added": 1798757296000,
+        "apkName": "org.sysreplace.cleaner_7.apk",
+        "hash": "fa21f4d85071591db497289a17d48f8562a44c7cd47caebefeb3a374e193a553",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.cleaner",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 965667,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "moe.shizuku.manager.permission.API_V23",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.3"
+      }
+    ],
+    "org.sysreplace.clock": [
+      {
+        "added": 1798845632000,
+        "apkName": "org.sysreplace.clock_4.apk",
+        "hash": "d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.clock",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1115505,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            32
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.0.3"
+      },
+      {
+        "added": 1798843201000,
+        "apkName": "org.sysreplace.clock_3.apk",
+        "hash": "09c82555fa168b1cd037020849c129f8dfa543e2c69486b7599b8ec6cfcca252",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.clock",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1098719,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            32
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 3,
+        "versionName": "1.0.2"
+      }
+    ],
+    "org.sysreplace.compass": [
+      {
+        "added": 1798843202000,
+        "apkName": "org.sysreplace.compass_7.apk",
+        "hash": "92e85baa2e082cc217545c18c38a5b85f052a88fe2092b09bdd89e984f0bda94",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.compass",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 851495,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.3"
+      },
+      {
+        "added": 1798757296000,
+        "apkName": "org.sysreplace.compass_6.apk",
+        "hash": "cfbf7683cd12093281e6d8d6c7440b54a1fbb006f768a4a71da8cc34f8c55584",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.compass",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 851293,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.0.2"
+      }
+    ],
+    "org.sysreplace.files": [
+      {
+        "added": 1798843202000,
+        "apkName": "org.sysreplace.files_8.apk",
+        "hash": "b9a5b737ad3f33eea393f17cf89df17144508fa62e807240cf281b446718d8cc",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.files",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1114257,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.6"
+      },
+      {
+        "added": 1798757296000,
+        "apkName": "org.sysreplace.files_7.apk",
+        "hash": "d6f919e4246fc3a7d59fc7c7ad1fe56248200c009fffffa5f0a3ffd0d63b6b21",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.files",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1114051,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            29
+          ],
+          [
+            "org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.5"
+      }
+    ],
+    "org.sysreplace.keyboard": [
+      {
+        "added": 1798843202000,
+        "apkName": "org.sysreplace.keyboard_8.apk",
+        "hash": "e1f3ee71c1da2a256b843176e06d6e0a61d95c336a9e1e1d830909fdf28f060d",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.keyboard",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 3739293,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.6"
+      },
+      {
+        "added": 1798807846000,
+        "apkName": "org.sysreplace.keyboard_7.apk",
+        "hash": "6afbfd300bcc45c8a068aad57068b14c9fca687aa995365c23f1da0a58f02133",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.keyboard",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 3738807,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.5"
+      }
+    ],
+    "org.sysreplace.launcher": [
+      {
+        "added": 1798843202000,
+        "apkName": "org.sysreplace.launcher_11.apk",
+        "hash": "af3383101c114b7883a69928354e2e8e69a101a407f0352d011154d49bc3a53d",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.launcher",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1151035,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.EXPAND_STATUS_BAR",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.SET_WALLPAPER_HINTS",
+            null
+          ],
+          [
+            "android.permission.SET_WALLPAPER",
+            null
+          ],
+          [
+            "org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 11,
+        "versionName": "1.0.8"
+      },
+      {
+        "added": 1798757297000,
+        "apkName": "org.sysreplace.launcher_10.apk",
+        "hash": "3d7cd3f701729b5538ed22c652d319ed3d48acc25cf7af45b5e66af2ebb1b6b3",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.launcher",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1150772,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.EXPAND_STATUS_BAR",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.SET_WALLPAPER_HINTS",
+            null
+          ],
+          [
+            "android.permission.SET_WALLPAPER",
+            null
+          ],
+          [
+            "org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 10,
+        "versionName": "1.0.7"
+      }
+    ],
+    "org.sysreplace.maps": [
+      {
+        "added": 1798843202000,
+        "apkName": "org.sysreplace.maps_5.apk",
+        "hash": "39b4f476c19842c826a10bafda4e5b2d9663ccad3c733cd87d1b9265d114c7b9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.maps",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1103719,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 5,
+        "versionName": "1.0.4"
+      },
+      {
+        "added": 1798807846000,
+        "apkName": "org.sysreplace.maps_4.apk",
+        "hash": "eb4166836ee70473efc559205da3fed30b300a3dd53db15c829e8a1379f7aa54",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.maps",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1153921,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_BACKGROUND_LOCATION",
+            null
+          ],
+          [
+            "android.permission.SEND_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.CALL_PHONE",
+            null
+          ],
+          [
+            "android.permission.ANSWER_PHONE_CALLS",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_CALL_LOG",
+            null
+          ],
+          [
+            "org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.0.3"
+      }
+    ],
+    "org.sysreplace.notes": [
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.notes_9.apk",
+        "hash": "03c9cdeabd6ff3b356558afbfb135d93e7104e792f4493af04f353e916b0d2da",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.notes",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1214499,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 9,
+        "versionName": "1.0.5"
+      },
+      {
+        "added": 1798805620000,
+        "apkName": "org.sysreplace.notes_8.apk",
+        "hash": "219e620741a02e7de86710bcdb5e1073b6b78110e56ebee700cc33f58f311aaf",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.notes",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1214257,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.4"
+      }
+    ],
+    "org.sysreplace.paint": [
+      {
+        "added": 1798845632000,
+        "apkName": "org.sysreplace.paint_3.apk",
+        "hash": "7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.paint",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1183739,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 3,
+        "versionName": "1.0.2"
+      },
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.paint_2.apk",
+        "hash": "fec952aaa1ac69c5583b347ac61d33ac739b64d8400442ee2998cd631e94f4a8",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.paint",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1183569,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ],
+          [
+            "org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 2,
+        "versionName": "1.0.1"
+      }
+    ],
+    "org.sysreplace.phone": [
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.phone_7.apk",
+        "hash": "4bebba1fee026fdd6a8d6e634e9706f7951c03bbbaf2e1dcbf4b79a6c07687ae",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.phone",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1166593,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.READ_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.WRITE_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.CALL_PHONE",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_CALL_LOG",
+            null
+          ],
+          [
+            "android.permission.WRITE_CALL_LOG",
+            null
+          ],
+          [
+            "android.permission.READ_SMS",
+            null
+          ],
+          [
+            "android.permission.SEND_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_MMS",
+            null
+          ],
+          [
+            "android.permission.WRITE_SMS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.4"
+      },
+      {
+        "added": 1798757297000,
+        "apkName": "org.sysreplace.phone_6.apk",
+        "hash": "2418df2698dd75accb8056b2c243d8a90931dffc66b937d98cc5b4dc222302ef",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.phone",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1166295,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.READ_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.WRITE_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.CALL_PHONE",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_CALL_LOG",
+            null
+          ],
+          [
+            "android.permission.WRITE_CALL_LOG",
+            null
+          ],
+          [
+            "android.permission.READ_SMS",
+            null
+          ],
+          [
+            "android.permission.SEND_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_MMS",
+            null
+          ],
+          [
+            "android.permission.WRITE_SMS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_FULL_SCREEN_INTENT",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 6,
+        "versionName": "1.0.3"
+      }
+    ],
+    "org.sysreplace.recorder": [
+      {
+        "added": 1798845632000,
+        "apkName": "org.sysreplace.recorder_10.apk",
+        "hash": "75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.recorder",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 919402,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+            null
+          ],
+          [
+            "org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 10,
+        "versionName": "1.0.6"
+      },
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.recorder_9.apk",
+        "hash": "bd6da31d6b259abaee5acf7058208f7418733e609359acccbc66b67e7e87f084",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.recorder",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 902043,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+            null
+          ],
+          [
+            "org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 9,
+        "versionName": "1.0.5"
+      }
+    ],
+    "org.sysreplace.settings": [
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.settings_4.apk",
+        "hash": "3116f0fd7559b3f7fad23ca60f6315d0259b805bf60bf3f2dd3cb333b06e2d5f",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.settings",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1474169,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.WRITE_SETTINGS",
+            null
+          ],
+          [
+            "org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "moe.shizuku.manager.permission.API_V23",
+            null
+          ]
+        ],
+        "versionCode": 4,
+        "versionName": "1.0.3"
+      },
+      {
+        "added": 1798840618000,
+        "apkName": "org.sysreplace.settings_3.apk",
+        "hash": "cdc7be76aa85ceedadf128cb0f35fea4b37e0e0105e4026b56c5ae01cbe6322a",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.settings",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1473835,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.PACKAGE_USAGE_STATS",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.WRITE_SETTINGS",
+            null
+          ],
+          [
+            "org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "moe.shizuku.manager.permission.API_V23",
+            null
+          ]
+        ],
+        "versionCode": 3,
+        "versionName": "1.0.2"
+      }
+    ],
+    "org.sysreplace.store": [
+      {
+        "added": 1798845633000,
+        "apkName": "org.sysreplace.store_8.apk",
+        "hash": "3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.store",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1168041,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            null
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.7"
+      },
+      {
+        "added": 1798843203000,
+        "apkName": "org.sysreplace.store_7.apk",
+        "hash": "ee8d37c2641b41daf71c0fe09fce696ef542dfcb788082308392e8438a1892ab",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.store",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1167587,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_DELETE_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+            null
+          ],
+          [
+            "android.permission.QUERY_ALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.6"
+      }
+    ],
+    "org.sysreplace.viewer": [
+      {
+        "added": 1798845633000,
+        "apkName": "org.sysreplace.viewer_8.apk",
+        "hash": "6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.viewer",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1084039,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 8,
+        "versionName": "1.0.5"
+      },
+      {
+        "added": 1798843204000,
+        "apkName": "org.sysreplace.viewer_7.apk",
+        "hash": "9ab494e0d3169812a5dfa5d04663a94a27ef0e4f529dd6b9a29872a4e1d21355",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.sysreplace.viewer",
+        "sig": "24f9f569f11b767c53a3b633b06287f1",
+        "signer": "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163",
+        "size": 1084577,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 7,
+        "versionName": "1.0.4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="System Replacements" pubkey="30820503308202eba0030201020208730b6a7e3ba97cc3300d06092a864886f70d01010b0500302f3110300e060355040b1307462d44726f6964311b30190603550403131273797374656d7265706c6163656d656e74733020170d3236313233313133303030325a180f32303534303531383133303030325a302f3110300e060355040b1307462d44726f6964311b30190603550403131273797374656d7265706c6163656d656e747330820222300d06092a864886f70d01010105000382020f003082020a0282020100b4704d4bb59aebf68bf0b708b275f23d5db2a75af68d3efe05e2f97e830e9019c9749cef27c437ed17826e2f51ff933770d26791ac71a35bf57149dc75971bb2c78cd10fcfbcf15fba2c0501a9befb82fbb97da3ea98cf81f330f12fd52ac56aa2e97899130ee5863819e68101ea4e21a7ccc1c5b8403d44b9b273c3ce863fef75201b4ddcbebe1e9aaba8ece154c32af5986c409b74d4ba9b8604c66d088e2bb543e70c4335e39c5f32de10ebfbd0024d70ee62723edd7a4b53bce18796f45c793e7fed8ed594954bdbd501524f658e6a416830a9356c0911aeb04d414662dfed59dd3a6cc17a1c5f0ef443a70f2149e1722dfd0bb9171c0121b8df78a1021896a112190cc7a690549af8fd6fd2d3e8d94e1351653c86fb5eebea6b87f22c1ce730d46b4d8729839395eb01e30a0906e7319abac42ae672a938ed9ecbf7a87190d5ef23eda871baded6b534c9b8d411a9d200c3e83aa2af3100ccdc321644bb0ae1318037765432eeeb30df35a46d813cc76391eb25657e59db19045db54dd219defa880951218fdd38e0438a30b94e6284a91006a8ebe85eae8046d79e3d80dbf71b89ebf08b1ffe228cd06d1e116e064503530207673b1bd4b859df39af7048cb7dffc0996f9432c63fb13f288217632e6151f3e2de01cff93863d4e88c0facb2874c0a47148cfe089d5ead5f94c0f141eb2c0dcbbe562ee27321029207a70203010001a321301f301d0603551d0e04160414902949c63ec276851401a4502963d681679df8fd300d06092a864886f70d01010b050003820201000c7b6498187e257b8177ae64df2d8c6fb485892808ef14455cca7d62cf32d4876b1d530ebb03453f50253ffe47f0b2e37b8a531493bd8d813876bbf6398314da6433f6aa8a13da7f6ad6b70b6c2681ccfc54c911efd40982b5c4c90da3885ab1a458905c137abdd36d8acce6e7f7b4e0f3daa0cc5cee8fa84336346528b708c43f327b495185a55fe814ecfa4347228f2cccad830292585bdf4159040c1713bd77bbc0e8137e18556326c37b64a50ec3ca0caf3d0e073965b6c5800b705a1705cdac688617b399b5e74d5467b67df8f509e80b5f6c46083d6b7bdaad93d56e3c4745b88955375c068e3e4e65302c7c4394c5a392d5cb030fbf4d66af3e806f21cc03f4c4093afcfed1ebe2dde5655b8ea45df369f5932e15e34529d1d88e03fc8ef38134646945844970988ae102a21dea52a8accdf09a7561bd8eef14401513f5ce8ab33141a201d0806a233e987f1147686dc4bbee78865df2421934766f58eecabe7fa0877c03337d1c63fb9db1a86e4d15977f4d338684fe1e2b7d83bd3b00667932f594cdf9585b1e5a1b50bca8a7d56245bb7913a13b36aa1c20ec6053321bb368971a4f3c2f7a20b843917d0367c1fc8bdcdeca370a462e6db358ffc632841b929112aebee050970048b0b650b656ea0b49fdf27ac5d1ba0e9425ae1e84422f140e7ac0162a49545eb4d98259ed58fbd2f86b6a4e43db1de1a999ce72" timestamp="1798845634" url="https://raw.githubusercontent.com/SystemReplacements/SystemReplacements/fdroid/repo" version="20002">
+		<description>Simple, open source replacements for the system apps on Xiaomi phones: calculator, camera, cleaner, compass, files, keyboard, launcher, notes, phone, recorder, viewer and an app manager. No ads, no tracking, no internet access.</description>
+	</repo>
+	<application id="org.sysreplace.calculator">
+		<id>org.sysreplace.calculator</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Calculator</name>
+		<summary>A clear calculator with a big keypad and your calculation history</summary>
+		<desc>&lt;p&gt;A calculator that does the everyday sums well, with keys big enough to hit.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Brackets, percent, square root and powers&lt;/li&gt;
+&lt;li&gt;History of your calculations, kept until you clear it&lt;/li&gt;
+&lt;li&gt;Keypad sized for phones and tablets, upright or sideways&lt;/li&gt;
+&lt;li&gt;Optional vibration on key press and fixed decimal places&lt;/li&gt;
+&lt;li&gt;Light and dark theme&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Science &amp; Education</categories>
+		<category>Science &amp; Education</category>
+		<web>https://github.com/systemreplacements/Calculator</web>
+		<source>https://github.com/systemreplacements/Calculator</source>
+		<tracker>https://github.com/systemreplacements/Calculator/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.calculator_8.apk</apkname>
+			<hash type="sha256">e39982a151a9e4023a59b03973e5d792fedb27bf9b1bb5dc1b6f20aa029bcdcc</hash>
+			<size>868925</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.calculator_7.apk</apkname>
+			<hash type="sha256">8eb9b6c196b730d547856a987eb7ae5686edb0ab4bdf01849e36641a48bbc41e</hash>
+			<size>868723</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.calculator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.camera">
+		<id>org.sysreplace.camera</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Camera</name>
+		<summary>A simple camera for photos and videos, with a Quick Settings tile</summary>
+		<desc>&lt;p&gt;Point, tap, done: a plain camera for photos and videos.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Photo and video, front and back camera&lt;/li&gt;
+&lt;li&gt;Flash (off, auto, on) and a light for videos&lt;/li&gt;
+&lt;li&gt;Self-timer, grid lines, tap to focus, pinch or tap to zoom&lt;/li&gt;
+&lt;li&gt;Quick Settings tile to open the camera from anywhere&lt;/li&gt;
+&lt;li&gt;Can be chosen as the camera for shortcuts where the phone allows it (on Android 11 and later, other apps' photo requests go only to the built-in camera)&lt;/li&gt;
+&lt;li&gt;Saves to DCIM/Camera&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web>https://github.com/systemreplacements/Camera</web>
+		<source>https://github.com/systemreplacements/Camera</source>
+		<tracker>https://github.com/systemreplacements/Camera/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>7</marketvercode>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.camera_7.apk</apkname>
+			<hash type="sha256">bd1f3f7070ea57c5c3e556fcdfe1f5565b763e0cc6bf3ee366c1b725b241d9f3</hash>
+			<size>1797213</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>CAMERA,READ_EXTERNAL_STORAGE,RECORD_AUDIO,WRITE_EXTERNAL_STORAGE,org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+			<features>android.hardware.camera.any</features>
+		</package>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>6</versioncode>
+			<apkname>org.sysreplace.camera_6.apk</apkname>
+			<hash type="sha256">7f1f1913aa33b17fa0a879d0a1719429134bad756b4759b5d6e159062a0a0c28</hash>
+			<size>1797011</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>CAMERA,READ_EXTERNAL_STORAGE,RECORD_AUDIO,WRITE_EXTERNAL_STORAGE,org.sysreplace.camera.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+			<features>android.hardware.camera.any</features>
+		</package>
+	</application>
+	<application id="org.sysreplace.cleaner">
+		<id>org.sysreplace.cleaner</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Cleaner</name>
+		<summary>Frees space: app cache, leftovers, trash, temporary, duplicate and large files</summary>
+		<desc>&lt;p&gt;Tick what to clean and press Clean. Every action first shows exactly which files it will delete.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;App cache of all apps at once (with Shizuku)&lt;/li&gt;
+&lt;li&gt;Leftover folders of apps you removed, including Android/data and obb with Shizuku&lt;/li&gt;
+&lt;li&gt;Trash, temporary files, empty folders and installer files (APK)&lt;/li&gt;
+&lt;li&gt;Duplicate and large files, which you pick yourself&lt;/li&gt;
+&lt;li&gt;Unused apps and the biggest apps&lt;/li&gt;
+&lt;li&gt;Disk usage: pick a folder to see what takes up space, biggest first&lt;/li&gt;
+&lt;li&gt;With Shizuku it also gives itself the file and usage access it needs, so there are no trips to Settings&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/systemreplacements/Cleaner</web>
+		<source>https://github.com/systemreplacements/Cleaner</source>
+		<tracker>https://github.com/systemreplacements/Cleaner/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.cleaner_8.apk</apkname>
+			<hash type="sha256">442e753951f32fd8c8c512c4ef2e2e1eaaccb99a1568e7c03a1d5e0ace3714a1</hash>
+			<size>982909</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>MANAGE_EXTERNAL_STORAGE,PACKAGE_USAGE_STATS,QUERY_ALL_PACKAGES,READ_EXTERNAL_STORAGE,REQUEST_DELETE_PACKAGES,WRITE_EXTERNAL_STORAGE,moe.shizuku.manager.permission.API_V23,org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.cleaner_7.apk</apkname>
+			<hash type="sha256">fa21f4d85071591db497289a17d48f8562a44c7cd47caebefeb3a374e193a553</hash>
+			<size>965667</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>MANAGE_EXTERNAL_STORAGE,PACKAGE_USAGE_STATS,QUERY_ALL_PACKAGES,READ_EXTERNAL_STORAGE,REQUEST_DELETE_PACKAGES,WRITE_EXTERNAL_STORAGE,moe.shizuku.manager.permission.API_V23,org.sysreplace.cleaner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.clock">
+		<id>org.sysreplace.clock</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Clock</name>
+		<summary>Alarms, world clock, timer and stopwatch in one simple app</summary>
+		<desc>&lt;p&gt;Alarms that ring on time, and the clock, timer and stopwatch you reach for every day.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Alarms: once or on the days you choose, with a label and vibration; snooze or stop from the lock screen&lt;/li&gt;
+&lt;li&gt;Rings on time even in battery saving, starts quietly and gets louder (can be turned off), stops by itself after the time you choose&lt;/li&gt;
+&lt;li&gt;Your own alarm sound from the phone's sounds&lt;/li&gt;
+&lt;li&gt;World clock: add cities and see their time and how far ahead or behind they are&lt;/li&gt;
+&lt;li&gt;Timer with a keypad and quick 1–30 minute buttons; rings even with the app closed&lt;/li&gt;
+&lt;li&gt;Stopwatch with laps that keeps counting with the app closed&lt;/li&gt;
+&lt;li&gt;Other apps can set alarms and timers in it (assistants, the launcher's next alarm)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Time</categories>
+		<category>Time</category>
+		<web>https://github.com/systemreplacements/Clock</web>
+		<source>https://github.com/systemreplacements/Clock</source>
+		<tracker>https://github.com/systemreplacements/Clock/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>4</marketvercode>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>4</versioncode>
+			<apkname>org.sysreplace.clock_4.apk</apkname>
+			<hash type="sha256">d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21</hash>
+			<size>1115505</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.SCHEDULE_EXACT_ALARM"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.2</version>
+			<versioncode>3</versioncode>
+			<apkname>org.sysreplace.clock_3.apk</apkname>
+			<hash type="sha256">09c82555fa168b1cd037020849c129f8dfa543e2c69486b7599b8ec6cfcca252</hash>
+			<size>1098719</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_EXACT_ALARM,USE_FULL_SCREEN_INTENT,VIBRATE,WAKE_LOCK,org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.SCHEDULE_EXACT_ALARM"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.compass">
+		<id>org.sysreplace.compass</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Compass</name>
+		<summary>A clean compass that keeps the screen on while you use it</summary>
+		<desc>&lt;p&gt;A compass that reads your phone's magnetic sensor, and nothing else.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Smooth or fast needle, your choice&lt;/li&gt;
+&lt;li&gt;Keeps the screen on while open (can be turned off)&lt;/li&gt;
+&lt;li&gt;Light and dark theme&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Navigation</categories>
+		<category>Navigation</category>
+		<web>https://github.com/systemreplacements/Compass</web>
+		<source>https://github.com/systemreplacements/Compass</source>
+		<tracker>https://github.com/systemreplacements/Compass/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>7</marketvercode>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.compass_7.apk</apkname>
+			<hash type="sha256">92e85baa2e082cc217545c18c38a5b85f052a88fe2092b09bdd89e984f0bda94</hash>
+			<size>851495</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.2</version>
+			<versioncode>6</versioncode>
+			<apkname>org.sysreplace.compass_6.apk</apkname>
+			<hash type="sha256">cfbf7683cd12093281e6d8d6c7440b54a1fbb006f768a4a71da8cc34f8c55584</hash>
+			<size>851293</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.compass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.files">
+		<id>org.sysreplace.files</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Files</name>
+		<summary>File manager with a two-panel Commander view: copy, move, rename, delete</summary>
+		<desc>&lt;p&gt;A file manager for your phone's storage, with a classic two-panel view for moving files around.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Browse folders, with shortcuts to Download, DCIM, Pictures and more&lt;/li&gt;
+&lt;li&gt;Commander tab: two folders side by side; copy or move the selected files to the other panel, with progress and a choice when a file already exists&lt;/li&gt;
+&lt;li&gt;Long-press to select: copy, move, rename, delete&lt;/li&gt;
+&lt;li&gt;New folder, search in a folder, sort by name, date or size, hidden files&lt;/li&gt;
+&lt;li&gt;Open files with any app; other apps can pick a file from Files (a wallpaper, an attachment)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/systemreplacements/Files</web>
+		<source>https://github.com/systemreplacements/Files</source>
+		<tracker>https://github.com/systemreplacements/Files/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.6</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.files_8.apk</apkname>
+			<hash type="sha256">b9a5b737ad3f33eea393f17cf89df17144508fa62e807240cf281b446718d8cc</hash>
+			<size>1114257</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>MANAGE_EXTERNAL_STORAGE,READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.5</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.files_7.apk</apkname>
+			<hash type="sha256">d6f919e4246fc3a7d59fc7c7ad1fe56248200c009fffffa5f0a3ffd0d63b6b21</hash>
+			<size>1114051</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>MANAGE_EXTERNAL_STORAGE,READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,org.sysreplace.files.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="29" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="29" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.keyboard">
+		<id>org.sysreplace.keyboard</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Keyboard</name>
+		<summary>Keyboard with suggestions, Polish letters, emoji and clipboard history</summary>
+		<desc>&lt;p&gt;A light keyboard that learns your words on your phone, and only there.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Word suggestions in English and Polish (over 400,000 built-in words), plus the words you use, learned only on your phone&lt;/li&gt;
+&lt;li&gt;Hold a key for Polish letters and accents (ą ć ę ł ń ó ś ź ż), numbers and symbols&lt;/li&gt;
+&lt;li&gt;Slide on the space bar to move the cursor; slide left from Delete to delete whole words&lt;/li&gt;
+&lt;li&gt;Emoji, grouped, with your recent ones first&lt;/li&gt;
+&lt;li&gt;Clipboard history: tap to paste, pin what you want to keep&lt;/li&gt;
+&lt;li&gt;Editing bar: select all, copy, paste, undo, cursor keys&lt;/li&gt;
+&lt;li&gt;Themes: like the app (light or dark), Blue, Light blue or Space&lt;/li&gt;
+&lt;li&gt;Number row, key hints, key height, sound and vibration options&lt;/li&gt;
+&lt;li&gt;Number pad in number fields; &quot;@&quot; and &quot;/&quot; in email and web address fields&lt;/li&gt;
+&lt;li&gt;Nothing is learned in password fields and incognito tabs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+&lt;p&gt;Suggestion word lists made from &lt;a href=&quot;https://github.com/hermitdave/FrequencyWords&quot;&gt;FrequencyWords&lt;/a&gt; by Hermit Dave (CC BY-SA 4.0).&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/systemreplacements/Keyboard</web>
+		<source>https://github.com/systemreplacements/Keyboard</source>
+		<tracker>https://github.com/systemreplacements/Keyboard/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.6</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.keyboard_8.apk</apkname>
+			<hash type="sha256">e1f3ee71c1da2a256b843176e06d6e0a61d95c336a9e1e1d830909fdf28f060d</hash>
+			<size>3739293</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.5</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.keyboard_7.apk</apkname>
+			<hash type="sha256">6afbfd300bcc45c8a068aad57068b14c9fca687aa995365c23f1da0a58f02133</hash>
+			<size>3738807</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.keyboard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.launcher">
+		<id>org.sysreplace.launcher</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Launcher</name>
+		<summary>Home screen with pages, dock, folders and widgets; app drawer optional</summary>
+		<desc>&lt;p&gt;A light, quick home screen that looks like the rest of System Replacements.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Pages of apps, a dock and a search bar&lt;/li&gt;
+&lt;li&gt;App drawer with search and an A–Z scroller, or none: every app on the home screen, new apps added automatically&lt;/li&gt;
+&lt;li&gt;Folders: drop one app on another&lt;/li&gt;
+&lt;li&gt;Widgets, and app shortcuts on long press&lt;/li&gt;
+&lt;li&gt;Date and next alarm at the top&lt;/li&gt;
+&lt;li&gt;Swipe down for notifications, double tap to lock&lt;/li&gt;
+&lt;li&gt;Wallpaper from your wallpaper apps or any picture in Files&lt;/li&gt;
+&lt;li&gt;Grid and icon size (bigger grid on tablets), hidden apps, themed icons, lock the layout&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Theming</categories>
+		<category>Theming</category>
+		<web>https://github.com/systemreplacements/Launcher</web>
+		<source>https://github.com/systemreplacements/Launcher</source>
+		<tracker>https://github.com/systemreplacements/Launcher/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>11</marketvercode>
+		<package>
+			<version>1.0.8</version>
+			<versioncode>11</versioncode>
+			<apkname>org.sysreplace.launcher_11.apk</apkname>
+			<hash type="sha256">af3383101c114b7883a69928354e2e8e69a101a407f0352d011154d49bc3a53d</hash>
+			<size>1151035</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>EXPAND_STATUS_BAR,REQUEST_DELETE_PACKAGES,SET_WALLPAPER,SET_WALLPAPER_HINTS,org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.7</version>
+			<versioncode>10</versioncode>
+			<apkname>org.sysreplace.launcher_10.apk</apkname>
+			<hash type="sha256">3d7cd3f701729b5538ed22c652d319ed3d48acc25cf7af45b5e66af2ebb1b6b3</hash>
+			<size>1150772</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>EXPAND_STATUS_BAR,REQUEST_DELETE_PACKAGES,SET_WALLPAPER,SET_WALLPAPER_HINTS,org.sysreplace.launcher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.maps">
+		<id>org.sysreplace.maps</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Maps</name>
+		<summary>OpenStreetMap maps, search and directions, with no account</summary>
+		<desc>&lt;p&gt;A simple map app with no account: OpenStreetMap maps, search and directions.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OpenStreetMap map that follows the dark theme&lt;/li&gt;
+&lt;li&gt;Search places and addresses; long-press anywhere for the address&lt;/li&gt;
+&lt;li&gt;Directions by car, bike or on foot, with distance, time and steps&lt;/li&gt;
+&lt;li&gt;Your location, and places opened from other apps (geo: links)&lt;/li&gt;
+&lt;li&gt;Map data © OpenStreetMap contributors; map images, search and directions from OpenStreetMap servers, which you can change in Settings&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Navigation</categories>
+		<category>Navigation</category>
+		<web>https://github.com/systemreplacements/Map</web>
+		<source>https://github.com/systemreplacements/Map</source>
+		<tracker>https://github.com/systemreplacements/Map/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>5</marketvercode>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>5</versioncode>
+			<apkname>org.sysreplace.maps_5.apk</apkname>
+			<hash type="sha256">39b4f476c19842c826a10bafda4e5b2d9663ccad3c733cd87d1b9265d114c7b9</hash>
+			<size>1103719</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,INTERNET,org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>4</versioncode>
+			<apkname>org.sysreplace.maps_4.apk</apkname>
+			<hash type="sha256">eb4166836ee70473efc559205da3fed30b300a3dd53db15c829e8a1379f7aa54</hash>
+			<size>1153921</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ANSWER_PHONE_CALLS,CALL_PHONE,INTERNET,READ_CALL_LOG,READ_PHONE_STATE,RECEIVE_SMS,SEND_SMS,org.sysreplace.maps.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.notes">
+		<id>org.sysreplace.notes</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Notes</name>
+		<summary>Simple notes: write, pin, search and share</summary>
+		<desc>&lt;p&gt;Notes without the clutter: a list and an editor.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Write, pin, search and share notes&lt;/li&gt;
+&lt;li&gt;Text shared from other apps becomes a new note&lt;/li&gt;
+&lt;li&gt;Sort by last edited, date created or title&lt;/li&gt;
+&lt;li&gt;Adjustable text size, optional confirmation before deleting&lt;/li&gt;
+&lt;li&gt;Light and dark theme&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Writing</categories>
+		<category>Writing</category>
+		<web>https://github.com/systemreplacements/Notes</web>
+		<source>https://github.com/systemreplacements/Notes</source>
+		<tracker>https://github.com/systemreplacements/Notes/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>9</marketvercode>
+		<package>
+			<version>1.0.5</version>
+			<versioncode>9</versioncode>
+			<apkname>org.sysreplace.notes_9.apk</apkname>
+			<hash type="sha256">03c9cdeabd6ff3b356558afbfb135d93e7104e792f4493af04f353e916b0d2da</hash>
+			<size>1214499</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.notes_8.apk</apkname>
+			<hash type="sha256">219e620741a02e7de86710bcdb5e1073b6b78110e56ebee700cc33f58f311aaf</hash>
+			<size>1214257</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.notes.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.paint">
+		<id>org.sysreplace.paint</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Paint</name>
+		<summary>Draw and paint with layers, brushes, fill and undo</summary>
+		<desc>&lt;p&gt;A drawing app with the controls where you expect them on a phone: tools along the bottom, brush size and opacity as tall sliders on the side with the eyedropper between them, and the tool's own options on top.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Brushes: pen, pencil, marker, soft brush, airbrush and calligraphy, each with its own size and opacity; the eraser can use any of them&lt;/li&gt;
+&lt;li&gt;Stabilizer for steady lines, and pen pressure with a stylus&lt;/li&gt;
+&lt;li&gt;Layers: add, duplicate, merge, reorder, hide, opacity, blend modes, lock transparency, add a picture as a layer&lt;/li&gt;
+&lt;li&gt;Fill with tolerance, on one layer or looking at all of them&lt;/li&gt;
+&lt;li&gt;Two fingers move, zoom and turn the canvas; tap with two fingers to undo and three to redo&lt;/li&gt;
+&lt;li&gt;Undo and redo, plus mirror the view to check your drawing&lt;/li&gt;
+&lt;li&gt;Canvas sizes from your screen to A4 and your own, on white or transparent paper&lt;/li&gt;
+&lt;li&gt;Saves by itself; export as PNG to Pictures/Paint&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Graphics</categories>
+		<category>Graphics</category>
+		<web>https://github.com/systemreplacements/Draw</web>
+		<source>https://github.com/systemreplacements/Draw</source>
+		<tracker>https://github.com/systemreplacements/Draw/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>3</marketvercode>
+		<package>
+			<version>1.0.2</version>
+			<versioncode>3</versioncode>
+			<apkname>org.sysreplace.paint_3.apk</apkname>
+			<hash type="sha256">7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b</hash>
+			<size>1183739</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.1</version>
+			<versioncode>2</versioncode>
+			<apkname>org.sysreplace.paint_2.apk</apkname>
+			<hash type="sha256">fec952aaa1ac69c5583b347ac61d33ac739b64d8400442ee2998cd631e94f4a8</hash>
+			<size>1183569</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.phone">
+		<id>org.sysreplace.phone</id>
+		<added>2026-12-31</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Phone</name>
+		<summary>Calls, contacts and text messages in one simple app, dual SIM ready</summary>
+		<desc>&lt;p&gt;Your phone, contacts and text messages together, in one light app.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Dialer that finds contacts as you type numbers or letters (T9)&lt;/li&gt;
+&lt;li&gt;Call screen with mute, speaker, Bluetooth, keypad and hold; pick a SIM when you have two&lt;/li&gt;
+&lt;li&gt;Call history, with blocking of unwanted numbers&lt;/li&gt;
+&lt;li&gt;Contacts: favourites, search, add and edit&lt;/li&gt;
+&lt;li&gt;Text messages with reply from the notification; received picture messages&lt;/li&gt;
+&lt;li&gt;Optional call recording (off by default) with a Recordings tab and automatic deletion after a time you choose. Android lets apps record only the microphone, so the other person is clear only on speaker&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Phone &amp; SMS</categories>
+		<category>Phone &amp; SMS</category>
+		<web>https://github.com/systemreplacements/Phone</web>
+		<source>https://github.com/systemreplacements/Phone</source>
+		<tracker>https://github.com/systemreplacements/Phone/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>7</marketvercode>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.phone_7.apk</apkname>
+			<hash type="sha256">4bebba1fee026fdd6a8d6e634e9706f7951c03bbbaf2e1dcbf4b79a6c07687ae</hash>
+			<size>1166593</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>CALL_PHONE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MICROPHONE,POST_NOTIFICATIONS,READ_CALL_LOG,READ_CONTACTS,READ_PHONE_STATE,READ_SMS,RECEIVE_MMS,RECEIVE_SMS,RECORD_AUDIO,SEND_SMS,USE_FULL_SCREEN_INTENT,WAKE_LOCK,WRITE_CALL_LOG,WRITE_CONTACTS,WRITE_SMS,org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>6</versioncode>
+			<apkname>org.sysreplace.phone_6.apk</apkname>
+			<hash type="sha256">2418df2698dd75accb8056b2c243d8a90931dffc66b937d98cc5b4dc222302ef</hash>
+			<size>1166295</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-31</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>CALL_PHONE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MICROPHONE,POST_NOTIFICATIONS,READ_CALL_LOG,READ_CONTACTS,READ_PHONE_STATE,READ_SMS,RECEIVE_MMS,RECEIVE_SMS,RECORD_AUDIO,SEND_SMS,USE_FULL_SCREEN_INTENT,WAKE_LOCK,WRITE_CALL_LOG,WRITE_CONTACTS,WRITE_SMS,org.sysreplace.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.recorder">
+		<id>org.sysreplace.recorder</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Recorder</name>
+		<summary>Voice and screen recorder: keeps going with the screen off or in other apps</summary>
+		<desc>&lt;p&gt;One big button to record sound or the screen, and your recordings to play back.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Sound: keeps recording with the screen off&lt;/li&gt;
+&lt;li&gt;Screen (Android 10+): records what's on screen while you use other apps, with system sounds (apps, videos, games), the microphone, both or no sound; 720p or 1080p, 30 or 60 frames a second&lt;/li&gt;
+&lt;li&gt;Screen record tile in Quick Settings to start and stop from anywhere&lt;/li&gt;
+&lt;li&gt;Screen recordings go to Movies/Screen recordings, where your gallery finds them; play or delete them in the app&lt;/li&gt;
+&lt;li&gt;Low, standard or high quality; mono or stereo&lt;/li&gt;
+&lt;li&gt;Normal, voice (noise reduction) or unprocessed microphone&lt;/li&gt;
+&lt;li&gt;Light and dark theme&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web>https://github.com/systemreplacements/Recorder</web>
+		<source>https://github.com/systemreplacements/Recorder</source>
+		<tracker>https://github.com/systemreplacements/Recorder/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>10</marketvercode>
+		<package>
+			<version>1.0.6</version>
+			<versioncode>10</versioncode>
+			<apkname>org.sysreplace.recorder_10.apk</apkname>
+			<hash type="sha256">75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7</hash>
+			<size>919402</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PROJECTION,FOREGROUND_SERVICE_MICROPHONE,RECORD_AUDIO,org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.5</version>
+			<versioncode>9</versioncode>
+			<apkname>org.sysreplace.recorder_9.apk</apkname>
+			<hash type="sha256">bd6da31d6b259abaee5acf7058208f7418733e609359acccbc66b67e7e87f084</hash>
+			<size>902043</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PROJECTION,FOREGROUND_SERVICE_MICROPHONE,RECORD_AUDIO,org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.settings">
+		<id>org.sysreplace.settings</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Settings</name>
+		<summary>Your phone's settings and every app in one place, with Shizuku for the rest</summary>
+		<desc>&lt;p&gt;Your phone's settings in one plain, searchable app, without accounts, Google services or emergency screens you never use. Every installed app is part of it too.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Network, connected devices, notifications, display, sound, battery, storage, location, security, screen time, accessibility, system and About phone&lt;/li&gt;
+&lt;li&gt;Search every setting from the top of the app&lt;/li&gt;
+&lt;li&gt;Brightness, screen timeout, rotation, sounds and more change right in the app after you allow &quot;Modify system settings&quot;; with Shizuku, settings Android keeps for itself too (Wi-Fi, mobile data, battery saver, animations and more)&lt;/li&gt;
+&lt;li&gt;Anything the app can't change opens the right page of Android's settings&lt;/li&gt;
+&lt;li&gt;Default apps: home screen, browser, phone and SMS&lt;/li&gt;
+&lt;li&gt;Apps: every app in one list. Uninstall, disable, force stop and clear data; permissions, background running and special access (Shizuku); select many apps at once; export an APK&lt;/li&gt;
+&lt;li&gt;What each preinstalled app does and how safe it is to remove (Recommended, Advanced, Expert, Unsafe), from the &lt;a href=&quot;https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation&quot;&gt;Universal Android Debloater&lt;/a&gt; list (GPL-3.0), built in&lt;/li&gt;
+&lt;li&gt;Privacy check: risky apps, and who can use the camera, location, microphone and more&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Replaces App manager: install Settings, then uninstall App manager.&lt;/p&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/systemreplacements/Settings</web>
+		<source>https://github.com/systemreplacements/Settings</source>
+		<tracker>https://github.com/systemreplacements/Settings/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>4</marketvercode>
+		<package>
+			<version>1.0.3</version>
+			<versioncode>4</versioncode>
+			<apkname>org.sysreplace.settings_4.apk</apkname>
+			<hash type="sha256">3116f0fd7559b3f7fad23ca60f6315d0259b805bf60bf3f2dd3cb333b06e2d5f</hash>
+			<size>1474169</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>PACKAGE_USAGE_STATS,QUERY_ALL_PACKAGES,REQUEST_DELETE_PACKAGES,WRITE_SETTINGS,moe.shizuku.manager.permission.API_V23,org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.2</version>
+			<versioncode>3</versioncode>
+			<apkname>org.sysreplace.settings_3.apk</apkname>
+			<hash type="sha256">cdc7be76aa85ceedadf128cb0f35fea4b37e0e0105e4026b56c5ae01cbe6322a</hash>
+			<size>1473835</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>PACKAGE_USAGE_STATS,QUERY_ALL_PACKAGES,REQUEST_DELETE_PACKAGES,WRITE_SETTINGS,moe.shizuku.manager.permission.API_V23,org.sysreplace.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.store">
+		<id>org.sysreplace.store</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Store</name>
+		<summary>App store for F-Droid repositories: F-Droid, IzzyOnDroid and more</summary>
+		<desc>&lt;p&gt;An app store for F-Droid repositories, laid out like the F-Droid app.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Comes with F-Droid, System Replacements, IzzyOnDroid, microG and Guardian Project; add any other repository by address and fingerprint, a link or a QR code&lt;/li&gt;
+&lt;li&gt;Opens on Updates: &quot;Update all&quot;, or one app at a time; apps it installed update without asking again on Android 12 and later&lt;/li&gt;
+&lt;li&gt;Store tab: categories sorted into groups, each opening its apps, and search&lt;/li&gt;
+&lt;li&gt;App pages with screenshots, description, links, permissions, anti-features and every version; tap the author to see all their apps&lt;/li&gt;
+&lt;li&gt;Every app list is checked against its repository's key, and every download against its checksum&lt;/li&gt;
+&lt;li&gt;A notification when a System Replacements app has an update (checked every hour, only that repository; can be turned off); other repositories are checked when you open Store&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/systemreplacements/Store</web>
+		<source>https://github.com/systemreplacements/Store</source>
+		<tracker>https://github.com/systemreplacements/Store/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.7</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.store_8.apk</apkname>
+			<hash type="sha256">3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9</hash>
+			<size>1168041</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>ACCESS_NETWORK_STATE,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.6</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.store_7.apk</apkname>
+			<hash type="sha256">ee8d37c2641b41daf71c0fe09fce696ef542dfcb788082308392e8438a1892ab</hash>
+			<size>1167587</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>ACCESS_NETWORK_STATE,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+	<application id="org.sysreplace.viewer">
+		<id>org.sysreplace.viewer</id>
+		<added>2027-01-01</added>
+		<lastupdated>2027-01-01</lastupdated>
+		<name>Viewer</name>
+		<summary>Opens photos, videos, music, PDFs and text files</summary>
+		<desc>&lt;p&gt;A small viewer for the files you open from other apps or pick yourself.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Photos: pinch or double-tap to zoom, animated GIFs&lt;/li&gt;
+&lt;li&gt;Videos with play, pause and seek; optional repeat&lt;/li&gt;
+&lt;li&gt;Music with cover, title, seek and 10-second skips&lt;/li&gt;
+&lt;li&gt;PDFs: scroll the pages, zoom in&lt;/li&gt;
+&lt;li&gt;Text and code: read, edit and save; new text files&lt;/li&gt;
+&lt;li&gt;Open a file with another app&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Part of &lt;a href=&quot;https://github.com/systemreplacements/SystemReplacements&quot;&gt;System Replacements&lt;/a&gt;: simple, open source replacements for the system apps, made for the Redmi Note 13 4G (HyperOS), Realme 8 and Lenovo Tab P11, and useful on any Android 8+ phone.&lt;/p&gt;
+&lt;p&gt;No ads, no tracking, no account.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web>https://github.com/systemreplacements/Viewer</web>
+		<source>https://github.com/systemreplacements/Viewer</source>
+		<tracker>https://github.com/systemreplacements/Viewer/issues</tracker>
+		<author>systemreplacements</author>
+		<marketversion></marketversion>
+		<marketvercode>8</marketvercode>
+		<package>
+			<version>1.0.5</version>
+			<versioncode>8</versioncode>
+			<apkname>org.sysreplace.viewer_8.apk</apkname>
+			<hash type="sha256">6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e</hash>
+			<size>1084039</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+		<package>
+			<version>1.0.4</version>
+			<versioncode>7</versioncode>
+			<apkname>org.sysreplace.viewer_7.apk</apkname>
+			<hash type="sha256">9ab494e0d3169812a5dfa5d04663a94a27ef0e4f529dd6b9a29872a4e1d21355</hash>
+			<size>1084577</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2027-01-01</added>
+			<sig>24f9f569f11b767c53a3b633b06287f1</sig>
+			<permissions>org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

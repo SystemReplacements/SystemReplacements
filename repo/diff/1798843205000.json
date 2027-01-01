@@ -1,0 +1,312 @@
+{
+  "repo": {
+    "timestamp": 1798845634000
+  },
+  "packages": {
+    "org.sysreplace.clock": {
+      "metadata": {
+        "added": 1798843201000,
+        "lastUpdated": 1798845632000
+      },
+      "versions": {
+        "71d803ca6a8d50f99211fc30b0bc17bcbda6df6cea2f3b11c783817ab72abcdd": null,
+        "d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.clock_4.apk",
+            "sha256": "d8a872b49cf6777d691482f22c48d377803a9e90327e907d5af954025fa68a21",
+            "size": 1115505
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.3",
+            "versionCode": 4,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.USE_FULL_SCREEN_INTENT"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "org.sysreplace.clock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.paint": {
+      "metadata": {
+        "added": 1798843203000,
+        "lastUpdated": 1798845632000
+      },
+      "versions": {
+        "eb85cb0d1f0082a4da7735d06b2bdb5ae07ef998e68d21e95a23e2aa1319ae10": null,
+        "7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.paint_3.apk",
+            "sha256": "7ab64456933e9c7aebffb0371ec5d74e06f13a29fccbb33037f36976defd168b",
+            "size": 1183739
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "org.sysreplace.paint.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.recorder": {
+      "metadata": {
+        "added": 1798843203000,
+        "lastUpdated": 1798845632000
+      },
+      "versions": {
+        "3d09c49bba261621c8dd8cb7cc8ad14f8f6a7895098ebb0e15e63496f3ca96de": null,
+        "75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7": {
+          "added": 1798845632000,
+          "file": {
+            "name": "/org.sysreplace.recorder_10.apk",
+            "sha256": "75edbdcd2ea53c8c700a7fe8786dc18870e45985a4f42fbd79385e93631b77c7",
+            "size": 919402
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.6",
+            "versionCode": 10,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              },
+              {
+                "name": "org.sysreplace.recorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.store": {
+      "metadata": {
+        "added": 1798843203000,
+        "lastUpdated": 1798845633000,
+        "featureGraphic": {
+          "en-US": {
+            "name": "/org.sysreplace.store/en-US/featureGraphic_90VBGTShAAZMOoE88XiSLbMNu50zVyRQn7JMhDmJPu8=.png",
+            "sha256": "f745411934a100064c3a813cf178922db30dbb9d335724509fb24c8439893eef",
+            "size": 22836
+          }
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.sysreplace.store/en-US/icon_C27DYN1Cpf-Tr7JAYqyqlf96XY_hH2KYmWow6MbMFt0=.png",
+            "sha256": "0b6ec360dd42a5ff93afb24062acaa95ff7a5d8fe11f6298996a30e8c6cc16dd",
+            "size": 12536
+          }
+        }
+      },
+      "versions": {
+        "8535e3a9b246f253936adf74ead913b1e06cce627eeb5491cee88b95deacd5ea": null,
+        "3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9": {
+          "added": 1798845633000,
+          "file": {
+            "name": "/org.sysreplace.store_8.apk",
+            "sha256": "3ebd3c610d356f9ed25dfd7e9da8ec40c85499cd809daf872d2bec82e1ca45f9",
+            "size": 1168041
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.7",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_DELETE_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "org.sysreplace.store.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "org.sysreplace.viewer": {
+      "metadata": {
+        "added": 1798843204000,
+        "lastUpdated": 1798845633000,
+        "featureGraphic": {
+          "en-US": {
+            "name": "/org.sysreplace.viewer/en-US/featureGraphic_v_qu0nd_4f8nyJb0gtTgrM_dfJDqxRzIJ3lxkz5O4WU=.png",
+            "sha256": "bffaaed2777fe1ff27c896f482d4e0accfdd7c90eac51cc8277971933e4ee165",
+            "size": 26182
+          }
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.sysreplace.viewer/en-US/icon_xc2v_0vN1T9_spUUsHRQ5KPoc5tNH0KWl6Lj5s05YF0=.png",
+            "sha256": "c5cdafff4bcdd53f7fb29514b07450e4a3e8739b4d1f429697a2e3e6cd39605d",
+            "size": 15290
+          }
+        }
+      },
+      "versions": {
+        "de120fa61b6cfafbe17c6daee59002eb9902b110fdf409a4344118ea58133b19": null,
+        "6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e": {
+          "added": 1798845633000,
+          "file": {
+            "name": "/org.sysreplace.viewer_8.apk",
+            "sha256": "6b50a0c20d225c59c6a3991c86f08bacd7f74700edd7846d62adf4aad6b3d84e",
+            "size": 1084039
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.0.5",
+            "versionCode": 8,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "7850518dfc00c03baa2466e12cf9f0c0645b9d2087a9d27ea75a8411ce832163"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "org.sysreplace.viewer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
